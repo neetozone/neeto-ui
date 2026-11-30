@@ -54,6 +54,20 @@ describe("formik/Checkbox", () => {
     });
   });
 
+  it("should store a boolean when the field has no initial value", async () => {
+    const onSubmit = jest.fn();
+    render(
+      <Form formikProps={{ initialValues: {}, onSubmit }}>
+        <Checkbox label="Checkbox" name="checkbox" />
+        <button type="submit">Submit</button>
+      </Form>
+    );
+    await userEvent.click(screen.getByRole("checkbox"));
+    await userEvent.click(screen.getByText("Submit"));
+    await waitFor(() => expect(onSubmit).toHaveBeenCalled());
+    expect(onSubmit.mock.calls[0][0].checkbox).toBe(true);
+  });
+
   it("should display error when checkbox is not checked", async () => {
     const onSubmit = jest.fn();
     render(<TestCheckboxForm {...{ onSubmit }} />);

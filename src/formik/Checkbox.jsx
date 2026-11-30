@@ -14,6 +14,11 @@ const Checkbox = forwardRef(({ name, ...rest }, ref) => (
 
       const fieldProps = {
         ...field,
+        // Formik stores a boolean only when the input's DOM value is empty,
+        // "true" or "false". React 18 turned value={undefined} into "", React 19
+        // leaves the browser default "on", which makes Formik store ["on"] for a
+        // field that starts undefined. A value passed in rest still wins.
+        value: field.value ?? "",
         onChange: e => {
           setStatus(dissoc(name, status));
           field.onChange(e);
@@ -22,7 +27,7 @@ const Checkbox = forwardRef(({ name, ...rest }, ref) => (
 
       return (
         <CheckboxField
-          checked={field.value}
+          checked={!!field.value}
           {...{ ...fieldProps, ref }}
           error={meta.touched ? meta.error || fieldStatus : ""}
           {...rest}
