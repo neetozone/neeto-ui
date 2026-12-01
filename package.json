@@ -196,7 +196,7 @@
     "tinycolor2": "^1.4.2",
     "tippy.js": "6.3.7",
     "use-eye-dropper": "^1.4.3",
-    "yup": "0.32.11",
+    "yup": "1.7.1",
     "zustand": "4.3.2"
   },
   "peerDependencies": {
@@ -227,7 +227,7 @@
     "react-router-dom": "5.3.3",
     "react-toastify": "9.0.1",
     "tippy.js": "6.3.7",
-    "yup": "0.32.11",
+    "yup": "^0.32.11 || ^1.0.0",
     "zustand": "4.3.2"
   },
   "directories": {
