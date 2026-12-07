@@ -15,7 +15,7 @@ import ReactDragListView from "react-drag-listview";
 import { useTranslation } from "react-i18next";
 import { useHistory } from "react-router-dom";
 
-import { ANTD_LOCALE } from "components/constants";
+import { ANTD_LOCALE, ANTD_WAVE_CONFIG } from "components/constants";
 import { useQueryParams, useTimeout } from "hooks";
 import {
   ANT_DESIGN_GLOBAL_TOKEN_OVERRIDES,
@@ -316,6 +316,7 @@ const Table = ({
     <ConfigProvider
       direction={getContentDir()}
       locale={ANTD_LOCALE[i18n.language || "en"]}
+      wave={ANTD_WAVE_CONFIG}
       theme={{
         token: { ...ANT_DESIGN_GLOBAL_TOKEN_OVERRIDES },
         components: {
