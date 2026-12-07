@@ -3,7 +3,7 @@ import React from "react";
 import { ConfigProvider } from "antd";
 import { useTranslation } from "react-i18next";
 
-import { ANTD_LOCALE } from "components/constants";
+import { ANTD_LOCALE, ANTD_WAVE_CONFIG } from "components/constants";
 import { ANT_DESIGN_GLOBAL_TOKEN_OVERRIDES } from "utils";
 
 const Provider = ({ children }) => {
@@ -12,6 +12,7 @@ const Provider = ({ children }) => {
   return (
     <ConfigProvider
       locale={ANTD_LOCALE[i18n.language || "en"]}
+      wave={ANTD_WAVE_CONFIG}
       theme={{
         token: { ...ANT_DESIGN_GLOBAL_TOKEN_OVERRIDES },
         components: {
