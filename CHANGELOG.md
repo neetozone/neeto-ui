@@ -23,6 +23,16 @@ Each change is prefixed with one of these keywords::
 - *Fixed*: Denotes bug fixes.
 - *Security*: Pertains to actions taken in response to vulnerabilities.
 
+## 9.2.2 - 2026-12-10
+
+- Changed: *Button*, *Dropdown.MenuItem.Button*, *Tab.Item*, *Table*,
+  *Pagination*, *BlockNavigation* and the *Sidebar* layout use the React Router
+  v6 API through `react-router-dom-v5-compat`. They must render under
+  `CompatRouter`, which the neeto-commons-frontend 6.2.9 `AppContainer`
+  provides. Tests that render them under a plain v5 router need `CompatRouter`
+  too.
+- Added: `react-router-dom-v5-compat` as a peer dependency.
+
 ## 8.14.1 - 2026-11-25
 
 - Fixed: *Modal* and *Pane* no longer throw when they open on React 19.
