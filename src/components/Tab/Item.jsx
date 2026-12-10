@@ -2,9 +2,7 @@ import React from "react";
 
 import classnames from "classnames";
 import PropTypes from "prop-types";
-import { NavLink } from "react-router-dom-v5-compat";
-
-import { getLinkProps } from "utils";
+import RouterNavLink from "atoms/RouterNavLink";
 
 const Item = ({
   active,
@@ -22,11 +20,11 @@ const Item = ({
       ? () => <i className={icon} data-testid="tab-item-icon" />
       : icon || React.Fragment;
 
-  const Parent = activeClassName ? NavLink : "button";
-  // The v6 NavLink adds the "active" class itself when it matches, as the v5
-  // one did by default, and its `end` replaces `exact`.
+  // The link gets the "active" class when it matches, as the v5 NavLink's
+  // default was. The `activeClassName` value itself was never passed on.
+  const Parent = activeClassName ? RouterNavLink : "button";
   const elementSpecificProps = activeClassName
-    ? { ...getLinkProps(to), end: exact ?? otherProps.end }
+    ? { to, exact }
     : { type: "button" };
 
   return (

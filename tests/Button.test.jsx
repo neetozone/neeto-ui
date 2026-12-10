@@ -103,4 +103,23 @@ describe("Button", () => {
       state: { from: "home" },
     });
   });
+
+  it("should resolve a relative `to` against the current URL", () => {
+    const { getAllByRole } = render(
+      <MemoryRouter initialEntries={["/users/123"]}>
+        <CompatRouter>
+          <Button label="String" to="edit" />
+          <Button
+            label="Object"
+            to={{ pathname: "../teams", search: "?a=1" }}
+          />
+          <Button label="Absolute" to="/settings" />
+        </CompatRouter>
+      </MemoryRouter>
+    );
+    const [stringLink, objectLink, absoluteLink] = getAllByRole("link");
+    expect(stringLink).toHaveAttribute("href", "/users/edit");
+    expect(objectLink).toHaveAttribute("href", "/teams?a=1");
+    expect(absoluteLink).toHaveAttribute("href", "/settings");
+  });
 });

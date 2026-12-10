@@ -1,6 +1,7 @@
 import { preprocessForSerialization } from "neetocist";
 import { parse, stringify } from "qs";
 import { complement, equals, isEmpty, omit, pipe, toPairs } from "ramda";
+import { parsePath, resolvePath } from "react-router-dom-v5-compat";
 
 // eslint-disable-next-line import/extensions
 import en from "src/translations/en.json";
@@ -22,6 +23,23 @@ const getScrollbarWidth = () => {
   parentDiv?.parentNode?.removeChild(parentDiv);
 
   return scrollbarWidth;
+};
+
+// The v5 Link resolved a relative path against the current URL, like an anchor
+// does, while the v6 one resolves it against the matched route.
+const resolveRelativePathname = (pathname, currentPathname) => {
+  if (!pathname || pathname.startsWith("/")) return pathname;
+
+  const directory = currentPathname.slice(
+    0,
+    currentPathname.lastIndexOf("/") + 1
+  );
+  const resolved = resolvePath(pathname, directory).pathname;
+  const endsWithDotSegment = /(^|\/)\.\.?$/.test(pathname);
+
+  return endsWithDotSegment && !resolved.endsWith("/")
+    ? `${resolved}/`
+    : resolved;
 };
 
 export const getTimezoneAppliedDateTime = inputDateTime => {
@@ -170,12 +188,58 @@ export const ANT_DESIGN_GLOBAL_TOKEN_OVERRIDES = {
   controlItemBgHover: "rgb(var(--neeto-ui-gray-100))",
 };
 
-// The v5 Link took the state inside a `to` object, while the v6 one takes it as
-// a separate prop and ignores it there.
-export const getLinkProps = to =>
-  typeof to === "object" && to !== null && "state" in to
-    ? { to: omit(["state"], to), state: to.state }
-    : { to };
+// Returns the v6 Link props that behave like the v5 `to`. The v5 Link also took
+// the state inside a `to` object, while the v6 one takes it as a separate prop
+// and ignores it there.
+export const getLinkProps = (to, currentPathname) => {
+  if (typeof to === "string") {
+    const path = parsePath(to);
+    const pathname = resolveRelativePathname(path.pathname, currentPathname);
+
+    return { to: pathname === path.pathname ? to : { ...path, pathname } };
+  }
+
+  if (typeof to !== "object" || to === null) return { to };
+
+  const { state, ...path } = to;
+  const pathname = resolveRelativePathname(path.pathname, currentPathname);
+  const linkProps = { to: { ...path, pathname } };
+
+  return "state" in to ? { ...linkProps, state } : linkProps;
+};
+
+// Matches the way the v5 NavLink did: a prefix match on whole segments unless
+// exact, an optional trailing slash unless strict, and case insensitive unless
+// sensitive. Returns the v5 match object, or null.
+export const matchV5Path = (
+  pathname,
+  toPathname,
+  { exact = false, strict = false, sensitive = false } = {}
+) => {
+  if (!toPathname) return null;
+
+  const normalize = value => (sensitive ? value : value.toLowerCase());
+  const current = normalize(pathname);
+  const endsWithSlash = toPathname.endsWith("/");
+  const path =
+    !strict && endsWithSlash
+      ? normalize(toPathname.slice(0, -1))
+      : normalize(toPathname);
+
+  if (current === path || (!strict && current === `${path}/`)) {
+    return { path: toPathname, url: pathname, isExact: true, params: {} };
+  }
+
+  const prefix = strict && endsWithSlash ? path : `${path}/`;
+  if (exact || !current.startsWith(prefix)) return null;
+
+  return {
+    path: toPathname,
+    url: pathname.slice(0, path.length) || "/",
+    isExact: false,
+    params: {},
+  };
+};
 
 export const getQueryParams = (options = {}) =>
   parse(location.search, { ignoreQueryPrefix: true, ...options });
