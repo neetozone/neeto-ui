@@ -4,6 +4,7 @@ import { act, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import showWaveEffect from "antd/lib/_util/wave/WaveEffect";
 import { BrowserRouter } from "react-router-dom";
+import { CompatRouter } from "react-router-dom-v5-compat";
 
 import { DatePicker, Table, TimePicker } from "components";
 import { dayjs } from "utils";
@@ -50,12 +51,16 @@ describe("antd wave effect", () => {
     const onRowSelect = jest.fn();
     render(
       <BrowserRouter>
-        <Table
-          {...{ onRowSelect }}
-          rowSelection
-          columnData={[{ dataIndex: "id", key: "id", title: "ID", width: 150 }]}
-          rowData={[{ id: 1 }]}
-        />
+        <CompatRouter>
+          <Table
+            {...{ onRowSelect }}
+            rowSelection
+            rowData={[{ id: 1 }]}
+            columnData={[
+              { dataIndex: "id", key: "id", title: "ID", width: 150 },
+            ]}
+          />
+        </CompatRouter>
       </BrowserRouter>
     );
     await clickAndWaitForWave(screen.getAllByRole("checkbox")[1]);

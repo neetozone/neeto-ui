@@ -2,7 +2,8 @@ import React from "react";
 
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { BrowserRouter } from "react-router-dom";
+import { BrowserRouter, MemoryRouter } from "react-router-dom";
+import { CompatRouter } from "react-router-dom-v5-compat";
 
 import { Tab } from "components";
 
@@ -21,12 +22,14 @@ describe("Tab", () => {
   it("should render a link when activeClassName is provided", () => {
     render(
       <BrowserRouter>
-        <Tab>
-          <Tab.Item activeClassName="active" to="/route">
-            Tab 1
-          </Tab.Item>
-          <Tab.Item>Tab 2</Tab.Item>
-        </Tab>
+        <CompatRouter>
+          <Tab>
+            <Tab.Item activeClassName="active" to="/route">
+              Tab 1
+            </Tab.Item>
+            <Tab.Item>Tab 2</Tab.Item>
+          </Tab>
+        </CompatRouter>
       </BrowserRouter>
     );
     const linkTab = screen.getByRole("tab", { name: "Tab 1" });
@@ -73,5 +76,33 @@ describe("Tab", () => {
       </Tab>
     );
     expect(screen.getByText("Tab 1")).toHaveClass("active");
+  });
+
+  it("should mark a link tab active on its route and nested routes", () => {
+    render(
+      <MemoryRouter initialEntries={["/route/nested"]}>
+        <CompatRouter>
+          <Tab>
+            <Tab.Item activeClassName="active" to="/route">
+              Tab 1
+            </Tab.Item>
+            <Tab.Item exact activeClassName="active" to="/route">
+              Tab 2
+            </Tab.Item>
+            <Tab.Item activeClassName="active" to="/other">
+              Tab 3
+            </Tab.Item>
+          </Tab>
+        </CompatRouter>
+      </MemoryRouter>
+    );
+    expect(screen.getByRole("tab", { name: "Tab 1" })).toHaveClass("active");
+    expect(screen.getByRole("tab", { name: "Tab 2" })).not.toHaveClass(
+      "active"
+    );
+
+    expect(screen.getByRole("tab", { name: "Tab 3" })).not.toHaveClass(
+      "active"
+    );
   });
 });

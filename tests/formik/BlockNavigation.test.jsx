@@ -4,7 +4,8 @@ import React from "react";
 import { render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { repeat } from "ramda";
-import { MemoryRouter as Router, Route, Switch, Link } from "react-router-dom";
+import { MemoryRouter as Router } from "react-router-dom";
+import { CompatRouter, Link, Route, Routes } from "react-router-dom-v5-compat";
 import * as yup from "yup";
 
 import BlockNavigation from "formikcomponents/BlockNavigation";
@@ -47,12 +48,15 @@ const TestForm = ({ isDirty, saveAndContinue }) => (
 
 const TestBlockNavigation = ({ isDirty, saveAndContinue }) => (
   <Router>
-    <Switch>
-      <Route exact path="/">
-        <TestForm {...{ isDirty, saveAndContinue }} />
-      </Route>
-      <Route component={TestComponent} path="/home" />
-    </Switch>
+    <CompatRouter>
+      <Routes>
+        <Route
+          element={<TestForm {...{ isDirty, saveAndContinue }} />}
+          path="/"
+        />
+        <Route element={<TestComponent />} path="/home" />
+      </Routes>
+    </CompatRouter>
   </Router>
 );
 

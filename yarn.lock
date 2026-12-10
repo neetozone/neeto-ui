@@ -2025,6 +2025,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/runtime@npm:^7.7.6":
+  version: 7.29.17
+  resolution: "@babel/runtime@npm:7.29.17"
+  checksum: 10c0/c56bdfd05d0316cc801f289dcae66d610e27993c5fc79f37e94d2a99c3b43312473fdc7e9f595b6e1201eb5d7398c8c614bd3bb7ff8c696ab0b5c7ecbeebcab2
+  languageName: node
+  linkType: hard
+
 "@babel/template@npm:^7.27.1, @babel/template@npm:^7.27.2":
   version: 7.27.2
   resolution: "@babel/template@npm:7.27.2"
@@ -2437,6 +2444,7 @@ __metadata:
     react-monaco-editor: "npm:^0.58.0"
     react-resizable: "npm:^3.0.4"
     react-router-dom: "npm:5.3.3"
+    react-router-dom-v5-compat: "npm:^6.30.6"
     react-select: "npm:5.6.0"
     react-toastify: "npm:9.0.1"
     rfs: "npm:^10.0.0"
@@ -2483,6 +2491,7 @@ __metadata:
     react-i18next: 11.16.8
     react-resizable: ^3.0.4
     react-router-dom: 5.3.3
+    react-router-dom-v5-compat: ^6.30.6
     react-toastify: 9.0.1
     tippy.js: 6.3.7
     yup: ^0.32.11 || ^1.0.0
@@ -3828,6 +3837,13 @@ __metadata:
     react: ^16.8.0 || 17.x
     react-dom: ^16.8.0 || 17.x
   checksum: 10c0/0c5a495dad987655a4e9436504f255295120a10adf909e77e4496e630f8e35e3d6fbcc78d162d67eab2bb673dcec4c685c2f77ff1717637849ab615fa976cb06
+  languageName: node
+  linkType: hard
+
+"@remix-run/router@npm:1.23.4":
+  version: 1.23.4
+  resolution: "@remix-run/router@npm:1.23.4"
+  checksum: 10c0/ef17eb2a606c125f09c55683585099725421af1c11f1c1d1c3841fe4eea3f99eb56b26ecbb17429a173c704ecae336c37e0d74855faa9330667433ef4f419436
   languageName: node
   linkType: hard
 
@@ -9464,6 +9480,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"history@npm:^5.3.0":
+  version: 5.3.0
+  resolution: "history@npm:5.3.0"
+  dependencies:
+    "@babel/runtime": "npm:^7.7.6"
+  checksum: 10c0/812ec839386222d6437bd78d9f05db32e47d105ada0ad8834b32626919dd2fee7a10001bc489510f93a8069d02f118214bd8d42a82f7cf9daf8e84fbcbbb2016
+  languageName: node
+  linkType: hard
+
 "hoist-non-react-statics@npm:^3.1.0, hoist-non-react-statics@npm:^3.3.0, hoist-non-react-statics@npm:^3.3.1":
   version: 3.3.2
   resolution: "hoist-non-react-statics@npm:3.3.2"
@@ -14524,6 +14549,21 @@ __metadata:
   languageName: node
   linkType: hard
 
+"react-router-dom-v5-compat@npm:^6.30.6":
+  version: 6.30.6
+  resolution: "react-router-dom-v5-compat@npm:6.30.6"
+  dependencies:
+    "@remix-run/router": "npm:1.23.4"
+    history: "npm:^5.3.0"
+    react-router: "npm:6.30.6"
+  peerDependencies:
+    react: ">=16.8"
+    react-dom: ">=16.8"
+    react-router-dom: 4 || 5
+  checksum: 10c0/6c040cbd1a7dc48aca2175222896ad6c1e331cf8a8dfc75e16e6e8c5bf52fe4003de9579853f9d632bb1a130cf36fcac054cfebdc39d5b28f9866807375e7bba
+  languageName: node
+  linkType: hard
+
 "react-router-dom@npm:5.3.3":
   version: 5.3.3
   resolution: "react-router-dom@npm:5.3.3"
@@ -14558,6 +14598,17 @@ __metadata:
   peerDependencies:
     react: ">=15"
   checksum: 10c0/f08f38231161f977095a162c68e6a49d8b3add43162cc730ff57522b4f8f6d2fd29b488248b38f9d902060176f6e20a79b14f5478f2e0388f7e6ee3588c879d2
+  languageName: node
+  linkType: hard
+
+"react-router@npm:6.30.6":
+  version: 6.30.6
+  resolution: "react-router@npm:6.30.6"
+  dependencies:
+    "@remix-run/router": "npm:1.23.4"
+  peerDependencies:
+    react: ">=16.8"
+  checksum: 10c0/d101388d92a44e159ef30dd2402a7f7b6aace8f837bb42aed1f8a6b3a4eff769d1822bf69382f0acb85a790628dac081c22bedb2bca12707e0e5e91427010fc3
   languageName: node
   linkType: hard
 

@@ -2,7 +2,9 @@ import React from "react";
 
 import classnames from "classnames";
 import PropTypes from "prop-types";
-import { NavLink } from "react-router-dom";
+import { NavLink } from "react-router-dom-v5-compat";
+
+import { getLinkProps } from "utils";
 
 const Item = ({
   active,
@@ -11,6 +13,8 @@ const Item = ({
   icon = null,
   onClick = () => {},
   activeClassName = "",
+  exact,
+  to,
   ...otherProps
 }) => {
   const Icon =
@@ -19,7 +23,11 @@ const Item = ({
       : icon || React.Fragment;
 
   const Parent = activeClassName ? NavLink : "button";
-  const buttonAttributes = activeClassName ? {} : { type: "button" };
+  // The v6 NavLink adds the "active" class itself when it matches, as the v5
+  // one did by default, and its `end` replaces `exact`.
+  const elementSpecificProps = activeClassName
+    ? { ...getLinkProps(to), end: exact ?? otherProps.end }
+    : { type: "button" };
 
   return (
     <Parent
@@ -33,7 +41,7 @@ const Item = ({
         ],
         { active }
       )}
-      {...{ onClick, ...otherProps, ...buttonAttributes }}
+      {...{ onClick, ...otherProps, ...elementSpecificProps }}
     >
       {icon && <Icon className="neeto-ui-tab__icon" />}
       {children}
@@ -65,6 +73,10 @@ Item.propTypes = {
    */
   onClick: PropTypes.func,
   activeClassName: PropTypes.string,
+  /**
+   * To match the route exactly when the TabItem is a link
+   */
+  exact: PropTypes.bool,
 };
 
 export default Item;

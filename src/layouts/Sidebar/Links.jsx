@@ -1,8 +1,12 @@
 import React from "react";
 
-import { NavLink, useLocation } from "react-router-dom";
+import classnames from "classnames";
+import { NavLink, useLocation } from "react-router-dom-v5-compat";
 
 import NavIconWrapper from "./NavIconWrapper";
+
+const LINK_CLASS_NAME =
+  "neeto-ui-flex neeto-ui-items-center neeto-ui-no-underline neeto-ui-select-none neeto-ui-sidebar__link";
 
 const Links = ({ navLinks = [], tooltipStyle }) => {
   const location = useLocation();
@@ -10,8 +14,19 @@ const Links = ({ navLinks = [], tooltipStyle }) => {
   return (
     <div className="neeto-ui-sidebar__links">
       {navLinks.map(
-        ({ label, to, icon, description, ...otherProps }, mainIndex) => {
+        (
+          {
+            label,
+            to,
+            icon,
+            description,
+            className = LINK_CLASS_NAME,
+            ...otherProps
+          },
+          mainIndex
+        ) => {
           const IconSVG = icon;
+          // A prefix match, which is looser than the v6 NavLink's own one.
           const url = new URL(to, window.location.href);
           const isActive = location.pathname.startsWith(url.pathname);
 
@@ -22,11 +37,8 @@ const Links = ({ navLinks = [], tooltipStyle }) => {
               key={mainIndex}
             >
               <NavLink
-                {...{ to }}
-                activeClassName="active"
-                className="neeto-ui-flex neeto-ui-items-center neeto-ui-no-underline neeto-ui-select-none neeto-ui-sidebar__link"
-                isActive={() => isActive}
-                {...otherProps}
+                {...{ to, ...otherProps }}
+                className={classnames(className, { active: isActive })}
               >
                 {icon && (
                   <div

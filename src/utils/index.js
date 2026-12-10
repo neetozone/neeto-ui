@@ -170,6 +170,13 @@ export const ANT_DESIGN_GLOBAL_TOKEN_OVERRIDES = {
   controlItemBgHover: "rgb(var(--neeto-ui-gray-100))",
 };
 
+// The v5 Link took the state inside a `to` object, while the v6 one takes it as
+// a separate prop and ignores it there.
+export const getLinkProps = to =>
+  typeof to === "object" && to !== null && "state" in to
+    ? { to: omit(["state"], to), state: to.state }
+    : { to };
+
 export const getQueryParams = (options = {}) =>
   parse(location.search, { ignoreQueryPrefix: true, ...options });
 

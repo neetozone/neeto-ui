@@ -1,5 +1,5 @@
 import { parse } from "qs";
-import { useLocation } from "react-router-dom";
+import { useLocation } from "react-router-dom-v5-compat";
 
 const useQueryParams = (options = {}) => {
   const location = useLocation();

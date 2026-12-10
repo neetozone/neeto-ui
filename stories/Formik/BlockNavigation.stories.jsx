@@ -1,6 +1,7 @@
 import React from "react";
 
-import { BrowserRouter as Router, Switch, Route } from "react-router-dom";
+import { BrowserRouter as Router } from "react-router-dom";
+import { CompatRouter, Route, Routes } from "react-router-dom-v5-compat";
 import * as yup from "yup";
 
 import { Button as NeetoUIButton } from "components";
@@ -36,45 +37,50 @@ const metadata = {
 
 const FormikStory = args => (
   <Router>
-    <Switch>
-      <Route exact path="*">
-        <div className="sp space-x-5 space-y-5 p-10">
-          <NeetoUIButton
-            iconPosition="left"
-            label="Go back"
-            style="secondary"
-            to="/test"
-            type="button"
-          />
-          <Form
-            formikProps={{
-              initialValues: { firstName: "Oliver", lastName: "" },
-              validationSchema: yup.object({
-                firstName: yup.string().required("First name is required"),
-                lastName: yup.string().required("Last name is required"),
-              }),
-              onSubmit: () => {
-                window.alert("Form submitted without errors");
+    <CompatRouter>
+      <Routes>
+        <Route
+          path="*"
+          element={
+            <div className="sp space-x-5 space-y-5 p-10">
+              <NeetoUIButton
+                iconPosition="left"
+                label="Go back"
+                style="secondary"
+                to="/test"
+                type="button"
+              />
+              <Form
+                formikProps={{
+                  initialValues: { firstName: "Oliver", lastName: "" },
+                  validationSchema: yup.object({
+                    firstName: yup.string().required("First name is required"),
+                    lastName: yup.string().required("Last name is required"),
+                  }),
+                  onSubmit: () => {
+                    window.alert("Form submitted without errors");
 
-                return Promise.resolve();
-              },
-            }}
-            {...args}
-          >
-            <BlockNavigation saveAndContinue={args.saveAndContinue} />
-            <div className="space-y-4">
-              <Input required label="First name" name="firstName" />
-              <Input required label="Last name" name="lastName" />
-              <div className="flex justify-center">
-                <Button label="Submit" type="submit" />
-              </div>
+                    return Promise.resolve();
+                  },
+                }}
+                {...args}
+              >
+                <BlockNavigation saveAndContinue={args.saveAndContinue} />
+                <div className="space-y-4">
+                  <Input required label="First name" name="firstName" />
+                  <Input required label="Last name" name="lastName" />
+                  <div className="flex justify-center">
+                    <Button label="Submit" type="submit" />
+                  </div>
+                </div>
+              </Form>
             </div>
-          </Form>
-        </div>
-      </Route>
-      {/* eslint-disable-next-line @bigbinary/neeto/use-common-routes */}
-      <Route component={<div>Test</div>} path="/test" />
-    </Switch>
+          }
+        />
+        {/* eslint-disable-next-line @bigbinary/neeto/use-common-routes */}
+        <Route element={<div>Test</div>} path="/test" />
+      </Routes>
+    </CompatRouter>
   </Router>
 );
 

@@ -3,6 +3,7 @@ import React, { useState } from "react";
 import { render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { BrowserRouter } from "react-router-dom";
+import { CompatRouter } from "react-router-dom-v5-compat";
 
 import { Table } from "components";
 import { getQueryParams } from "utils";
@@ -62,7 +63,9 @@ const rowData = [
 
 const NeetoUITable = props => (
   <BrowserRouter>
-    <Table {...props} />
+    <CompatRouter>
+      <Table {...props} />
+    </CompatRouter>
   </BrowserRouter>
 );
 
