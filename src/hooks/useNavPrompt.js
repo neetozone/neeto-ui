@@ -1,22 +1,23 @@
-import { useEffect, useRef, useState } from "react";
+import { useContext, useEffect, useRef, useState } from "react";
 
-import { useHistory } from "react-router-dom";
+import { UNSAFE_NavigationContext } from "react-router-dom-v5-compat";
 
 const useNavPrompt = ({ shouldBlock = true }) => {
   const [isBlocked, setIsBlocked] = useState(false);
 
-  const history = useHistory();
+  // Blocking needs the v5 history, as v6 has no history.block outside a data
+  // router. Under CompatRouter, the v6 navigator is that v5 history.
+  const { navigator: history } = useContext(UNSAFE_NavigationContext);
   const unblockRef = useRef();
   const navRef = useRef();
 
   const continueNavigation = () => {
-    if (isBlocked && unblockRef.current) {
-      unblockRef.current?.();
-      setIsBlocked(false);
-      if (navRef.current) {
-        const { action, transition } = navRef.current;
-        handleNavigation(action, transition);
-      }
+    if (!(isBlocked && unblockRef.current)) return;
+    unblockRef.current?.();
+    setIsBlocked(false);
+    if (navRef.current) {
+      const { action, transition } = navRef.current;
+      handleNavigation(action, transition);
     }
   };
 

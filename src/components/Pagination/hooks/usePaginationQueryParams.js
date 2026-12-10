@@ -1,18 +1,18 @@
 import { mergeLeft } from "ramda";
-import { useHistory } from "react-router-dom";
+import { useNavigate } from "react-router-dom-v5-compat";
 
 import { useQueryParams } from "hooks";
 import { buildUrl } from "utils";
 
 const usePaginationQueryParams = () => {
   const queryParams = useQueryParams();
-  const history = useHistory();
+  const navigate = useNavigate();
 
   const updatePageInQueryParam = page => {
     const params = { page };
 
     const pathname = window.location.pathname;
-    history.push(buildUrl(pathname, mergeLeft(params, queryParams)));
+    navigate(buildUrl(pathname, mergeLeft(params, queryParams)));
   };
 
   return { updatePageInQueryParam };

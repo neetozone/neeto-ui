@@ -2,7 +2,7 @@ import React from "react";
 
 import classnames from "classnames";
 import PropTypes from "prop-types";
-import { Link } from "react-router-dom";
+import RouterLink from "atoms/RouterLink";
 
 import Spinner from "./Spinner";
 import Tooltip from "./Tooltip";
@@ -50,7 +50,7 @@ const Button = React.forwardRef(
 
     if (!disabled) {
       if (to) {
-        Parent = Link;
+        Parent = RouterLink;
         elementSpecificProps = { to };
       } else if (href) {
         Parent = "a";

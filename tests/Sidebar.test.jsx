@@ -11,6 +11,7 @@ import {
   Keyboard,
 } from "neetoicons";
 import { BrowserRouter as Router } from "react-router-dom";
+import { CompatRouter } from "react-router-dom-v5-compat";
 
 import Sidebar from "layouts/Sidebar";
 
@@ -69,7 +70,9 @@ describe("Sidebar", () => {
   it("should render without error", () => {
     const { getByTestId } = render(
       <Router>
-        <Sidebar {...sidebarProps} />
+        <CompatRouter>
+          <Sidebar {...sidebarProps} />
+        </CompatRouter>
       </Router>
     );
     expect(getByTestId("sidebar-wrapper")).toBeInTheDocument();
@@ -78,7 +81,9 @@ describe("Sidebar", () => {
   it("should display all navlink elements correctly", () => {
     const { getByTestId } = render(
       <Router>
-        <Sidebar {...sidebarProps} />
+        <CompatRouter>
+          <Sidebar {...sidebarProps} />
+        </CompatRouter>
       </Router>
     );
 
@@ -93,7 +98,9 @@ describe("Sidebar", () => {
   it("should display profile information correctly", async () => {
     const { getByText, container, queryByText, findByText } = render(
       <Router>
-        <Sidebar {...sidebarProps} />
+        <CompatRouter>
+          <Sidebar {...sidebarProps} />
+        </CompatRouter>
       </Router>
     );
 
@@ -111,7 +118,9 @@ describe("Sidebar", () => {
   it("should apply featured toolTipStyle correctly", async () => {
     const { container, findByText } = render(
       <Router>
-        <Sidebar {...sidebarProps} tooltipStyle="featured" />
+        <CompatRouter>
+          <Sidebar {...sidebarProps} tooltipStyle="featured" />
+        </CompatRouter>
       </Router>
     );
     const { to, label, description } = navLinks[0];
@@ -126,7 +135,9 @@ describe("Sidebar", () => {
   it("should apply default toolTipStyle correctly", async () => {
     const { queryByText, findByText, container } = render(
       <Router>
-        <Sidebar {...sidebarProps} tooltipStyle="default" />
+        <CompatRouter>
+          <Sidebar {...sidebarProps} tooltipStyle="default" />
+        </CompatRouter>
       </Router>
     );
 
@@ -147,10 +158,12 @@ describe("Sidebar", () => {
     const onAppSwitcherToggle = jest.fn();
     const { container } = render(
       <Router>
-        <Sidebar
-          {...{ ...sidebarProps, onAppSwitcherToggle }}
-          showAppSwitcher
-        />
+        <CompatRouter>
+          <Sidebar
+            {...{ ...sidebarProps, onAppSwitcherToggle }}
+            showAppSwitcher
+          />
+        </CompatRouter>
       </Router>
     );
 
@@ -166,7 +179,9 @@ describe("Sidebar", () => {
   it("should display help links correctly", async () => {
     const { container, queryByText, findByText } = render(
       <Router>
-        <Sidebar {...sidebarProps} />
+        <CompatRouter>
+          <Sidebar {...sidebarProps} />
+        </CompatRouter>
       </Router>
     );
 

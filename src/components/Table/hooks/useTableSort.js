@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 
 import { isPresent } from "neetocist";
 import { isNil, mergeLeft } from "ramda";
-import { useHistory } from "react-router-dom";
+import { useNavigate } from "react-router-dom-v5-compat";
 
 import { useQueryParams } from "hooks";
 import { buildUrl, getQueryParams, setToLocalStorage } from "utils";
@@ -28,7 +28,7 @@ const useTableSort = ({
     setSortedInfo(getSortInfoFromQueryParams(queryParams));
   }, [queryParams?.sort_by, queryParams?.order_by]);
 
-  const history = useHistory();
+  const navigate = useNavigate();
 
   const persistSortPreference = params => {
     if (!shouldPersistSort) return;
@@ -55,16 +55,20 @@ const useTableSort = ({
 
     // Restore the persisted sort into the URL on mount; the URL remains the
     // single source of truth afterwards.
-    history.replace(
+    navigate(
       buildUrl(
         window.location.pathname,
         mergeLeft(
           { sort_by: persistedSort.sort_by, order_by: persistedSort.order_by },
           currentQueryParams
         )
-      )
+      ),
+      { replace: true }
     );
-  }, [shouldPersistSort, localStorageKeyPrefix, history]);
+    // navigate changes on every navigation, unlike the v5 history, so it is
+    // left out to run this only when the persistence settings change.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [shouldPersistSort, localStorageKeyPrefix]);
 
   const handleTableChange = (pagination, sorter) => {
     const params = {
@@ -76,7 +80,7 @@ const useTableSort = ({
     persistSortPreference(params);
 
     const pathname = window.location.pathname;
-    history.push(buildUrl(pathname, mergeLeft(params, queryParams)));
+    navigate(buildUrl(pathname, mergeLeft(params, queryParams)));
   };
 
   return { handleTableChange, sortedInfo, setSortedInfo };

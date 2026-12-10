@@ -3,9 +3,14 @@ import React, { useState } from "react";
 import { render, screen, waitFor, within } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { BrowserRouter } from "react-router-dom";
+import { CompatRouter } from "react-router-dom-v5-compat";
 
 import { Table } from "components";
-import { getQueryParams } from "utils";
+import {
+  getQueryParams,
+  removeFromLocalStorage,
+  setToLocalStorage,
+} from "utils";
 
 const columnData = [
   { dataIndex: "id", key: "id", title: "ID", width: 150, fixed: "left" },
@@ -62,7 +67,9 @@ const rowData = [
 
 const NeetoUITable = props => (
   <BrowserRouter>
-    <Table {...props} />
+    <CompatRouter>
+      <Table {...props} />
+    </CompatRouter>
   </BrowserRouter>
 );
 
@@ -233,6 +240,32 @@ describe("Table", () => {
       sort_by: "last_name",
       order_by: "asc",
     });
+  });
+
+  it("should put a saved sort order into the URL without adding a history entry", async () => {
+    const storageKey = "NEETOUI-users-table-SORT";
+    window.history.replaceState(null, "", "/users?page=2");
+    setToLocalStorage(storageKey, { sort_by: "last_name", order_by: "desc" });
+    const historyLength = window.history.length;
+
+    render(
+      <NeetoUITable
+        {...{ columnData, rowData }}
+        persistSort
+        localStorageKeyPrefix="users-table"
+      />
+    );
+
+    await waitFor(() =>
+      expect(getQueryParams()).toEqual({
+        page: "2",
+        sort_by: "last_name",
+        order_by: "desc",
+      })
+    );
+    expect(window.location.pathname).toBe("/users");
+    expect(window.history.length).toBe(historyLength);
+    removeFromLocalStorage(storageKey);
   });
 
   it("should call the callback for hiding columns when the hide column menu item is clicked", async () => {

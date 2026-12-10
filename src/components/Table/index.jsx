@@ -13,7 +13,7 @@ import PropTypes from "prop-types";
 import { assoc, isEmpty, mergeLeft, pluck } from "ramda";
 import ReactDragListView from "react-drag-listview";
 import { useTranslation } from "react-i18next";
-import { useHistory } from "react-router-dom";
+import { useNavigate } from "react-router-dom-v5-compat";
 
 import { ANTD_LOCALE, ANTD_WAVE_CONFIG } from "components/constants";
 import { useQueryParams, useTimeout } from "hooks";
@@ -94,7 +94,7 @@ const Table = ({
   const { setBulkSelectedAllRows: handleSetBulkSelectedAllRows } =
     bulkSelectAllRowsProps ?? {};
 
-  const history = useHistory();
+  const navigate = useNavigate();
 
   const headerRef = useRef();
   const tableOnChangeProps = useRef({});
@@ -293,7 +293,7 @@ const Table = ({
     const pathname = window.location.pathname;
 
     isDefaultPageChangeHandler
-      ? history.push(buildUrl(pathname, mergeLeft({ page }, queryParams)))
+      ? navigate(buildUrl(pathname, mergeLeft({ page }, queryParams)))
       : handlePageChange(page, pageSize);
   }, [rowData]);
 
