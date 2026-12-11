@@ -1,7 +1,6 @@
 import React from "react";
 
-import { BrowserRouter } from "react-router-dom";
-import { CompatRouter } from "react-router-dom-v5-compat";
+import { BrowserRouter } from "react-router";
 
 import Pagination from "components/Pagination";
 
@@ -73,9 +72,7 @@ const metadata = {
 
 const Template = args => (
   <BrowserRouter>
-    <CompatRouter>
-      <Pagination {...args} />
-    </CompatRouter>
+    <Pagination {...args} />
   </BrowserRouter>
 );
 

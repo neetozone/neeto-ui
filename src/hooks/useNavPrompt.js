@@ -1,12 +1,12 @@
 import { useContext, useEffect, useRef, useState } from "react";
 
-import { UNSAFE_NavigationContext } from "react-router-dom-v5-compat";
+import { UNSAFE_NavigationContext } from "react-router";
 
 const useNavPrompt = ({ shouldBlock = true }) => {
   const [isBlocked, setIsBlocked] = useState(false);
 
-  // Blocking needs the v5 history, as v6 has no history.block outside a data
-  // router. Under CompatRouter, the v6 navigator is that v5 history.
+  // React Router has no history.block outside a data router. neeto-commons' router
+  // passes its own history (v4) as the navigator, and that one has block.
   const { navigator: history } = useContext(UNSAFE_NavigationContext);
   const unblockRef = useRef();
   const navRef = useRef();

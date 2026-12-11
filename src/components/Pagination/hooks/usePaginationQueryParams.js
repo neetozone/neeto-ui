@@ -1,5 +1,5 @@
 import { mergeLeft } from "ramda";
-import { useNavigate } from "react-router-dom-v5-compat";
+import { useNavigate } from "react-router";
 
 import { useQueryParams } from "hooks";
 import { buildUrl } from "utils";

@@ -2,17 +2,14 @@ import React from "react";
 
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { BrowserRouter, MemoryRouter } from "react-router-dom";
-import { CompatRouter } from "react-router-dom-v5-compat";
+import { BrowserRouter, MemoryRouter } from "react-router";
 
 import { Tab } from "components";
 
 const renderAt = (path, children) =>
   render(
     <MemoryRouter initialEntries={[path]}>
-      <CompatRouter>
-        <Tab>{children}</Tab>
-      </CompatRouter>
+      <Tab>{children}</Tab>
     </MemoryRouter>
   );
 
@@ -33,14 +30,12 @@ describe("Tab", () => {
   it("should render a link when activeClassName is provided", () => {
     render(
       <BrowserRouter>
-        <CompatRouter>
-          <Tab>
-            <Tab.Item activeClassName="active" to="/route">
-              Tab 1
-            </Tab.Item>
-            <Tab.Item>Tab 2</Tab.Item>
-          </Tab>
-        </CompatRouter>
+        <Tab>
+          <Tab.Item activeClassName="active" to="/route">
+            Tab 1
+          </Tab.Item>
+          <Tab.Item>Tab 2</Tab.Item>
+        </Tab>
       </BrowserRouter>
     );
     const linkTab = screen.getByRole("tab", { name: "Tab 1" });
@@ -92,19 +87,17 @@ describe("Tab", () => {
   it("should mark a link tab active on its route and nested routes", () => {
     render(
       <MemoryRouter initialEntries={["/route/nested"]}>
-        <CompatRouter>
-          <Tab>
-            <Tab.Item activeClassName="active" to="/route">
-              Tab 1
-            </Tab.Item>
-            <Tab.Item exact activeClassName="active" to="/route">
-              Tab 2
-            </Tab.Item>
-            <Tab.Item activeClassName="active" to="/other">
-              Tab 3
-            </Tab.Item>
-          </Tab>
-        </CompatRouter>
+        <Tab>
+          <Tab.Item activeClassName="active" to="/route">
+            Tab 1
+          </Tab.Item>
+          <Tab.Item exact activeClassName="active" to="/route">
+            Tab 2
+          </Tab.Item>
+          <Tab.Item activeClassName="active" to="/other">
+            Tab 3
+          </Tab.Item>
+        </Tab>
       </MemoryRouter>
     );
     expect(screen.getByRole("tab", { name: "Tab 1" })).toHaveClass("active");

@@ -2,8 +2,7 @@ import React from "react";
 
 import { render } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { BrowserRouter } from "react-router-dom";
-import { CompatRouter } from "react-router-dom-v5-compat";
+import { BrowserRouter } from "react-router";
 
 import { Pagination } from "components";
 import { getQueryParams } from "utils";
@@ -14,9 +13,7 @@ const pageSize = 100;
 
 const NeetoUIPagination = props => (
   <BrowserRouter>
-    <CompatRouter>
-      <Pagination {...props} />
-    </CompatRouter>
+    <Pagination {...props} />
   </BrowserRouter>
 );
 

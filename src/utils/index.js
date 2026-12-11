@@ -1,7 +1,7 @@
 import { preprocessForSerialization } from "neetocist";
 import { parse, stringify } from "qs";
 import { complement, equals, isEmpty, omit, pipe, toPairs } from "ramda";
-import { parsePath, resolvePath } from "react-router-dom-v5-compat";
+import { parsePath, resolvePath } from "react-router";
 
 // eslint-disable-next-line import/extensions
 import en from "src/translations/en.json";
