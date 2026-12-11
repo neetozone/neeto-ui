@@ -23,6 +23,17 @@ Each change is prefixed with one of these keywords::
 - *Fixed*: Denotes bug fixes.
 - *Security*: Pertains to actions taken in response to vulnerabilities.
 
+## 9.2.3 - 2026-12-11
+
+- **BREAKING** Changed: the components that use routing now import from
+  `react-router`, so they need React Router 7 instead of `CompatRouter`. The
+  neeto-commons-frontend 7.1.1 `AppContainer` provides it. *BlockNavigation* also
+  needs that router's `history`, because React Router's own `BrowserRouter` and
+  `MemoryRouter` can't block navigation. Tests and stories that render it need
+  the same.
+- Changed: the `react-router` 7 peer dependency replaces `react-router-dom` and
+  `react-router-dom-v5-compat`.
+
 ## 9.2.2 - 2026-12-10
 
 - Changed: *Button*, *Dropdown.MenuItem.Button*, *Tab.Item*, *Table*,
