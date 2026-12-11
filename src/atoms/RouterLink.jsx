@@ -1,6 +1,6 @@
 import React, { forwardRef } from "react";
 
-import { Link, useLocation } from "react-router-dom-v5-compat";
+import { Link, useLocation } from "react-router";
 
 import { getLinkProps } from "utils";
 

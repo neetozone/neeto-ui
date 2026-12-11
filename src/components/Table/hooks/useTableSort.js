@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 
 import { isPresent } from "neetocist";
 import { isNil, mergeLeft } from "ramda";
-import { useNavigate } from "react-router-dom-v5-compat";
+import { useNavigate } from "react-router";
 
 import { useQueryParams } from "hooks";
 import { buildUrl, getQueryParams, setToLocalStorage } from "utils";

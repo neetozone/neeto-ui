@@ -1,10 +1,15 @@
 /* eslint-disable no-undef */
+import { TextDecoder, TextEncoder } from "util";
+
 import "@testing-library/jest-dom";
 import failOnConsole from "jest-fail-on-console";
 
 import { initializeI18n } from "components/TranslationProvider/i18n";
 
 import { failOnConsoleOptions } from "./jest-config/config";
+
+// React Router 7 uses these when it loads, and jsdom doesn't provide them.
+Object.assign(global, { TextDecoder, TextEncoder });
 
 // Fixes element.getTotalLength is not a function. Refer: https://github.com/framer/motion/issues/204
 if (!SVGElement.prototype.getTotalLength) {

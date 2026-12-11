@@ -1,7 +1,7 @@
 import React, { forwardRef } from "react";
 
 import classnames from "classnames";
-import { Link, useLocation } from "react-router-dom-v5-compat";
+import { Link, useLocation } from "react-router";
 
 import { getLinkProps, matchV5Path } from "utils";
 

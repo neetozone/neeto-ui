@@ -1,13 +1,17 @@
 import React from "react";
 
-import { BrowserRouter as Router } from "react-router-dom";
-import { CompatRouter, Route, Routes } from "react-router-dom-v5-compat";
+import { createBrowserHistory } from "history";
+import { Route, Routes } from "react-router";
 import * as yup from "yup";
 
 import { Button as NeetoUIButton } from "components";
 import { Input, BlockNavigation } from "formikcomponents";
 import Button from "formikcomponents/Button";
 import Form from "formikcomponents/Form";
+
+import HistoryRouter from "../../tests/helpers/HistoryRouter";
+
+const history = createBrowserHistory();
 
 const description = `
 \`import { BlockNavigation } from "@bigbinary/neetoui/formik";\`
@@ -36,52 +40,50 @@ const metadata = {
 };
 
 const FormikStory = args => (
-  <Router>
-    <CompatRouter>
-      <Routes>
-        <Route
-          path="*"
-          element={
-            <div className="sp space-x-5 space-y-5 p-10">
-              <NeetoUIButton
-                iconPosition="left"
-                label="Go back"
-                style="secondary"
-                to="/test"
-                type="button"
-              />
-              <Form
-                formikProps={{
-                  initialValues: { firstName: "Oliver", lastName: "" },
-                  validationSchema: yup.object({
-                    firstName: yup.string().required("First name is required"),
-                    lastName: yup.string().required("Last name is required"),
-                  }),
-                  onSubmit: () => {
-                    window.alert("Form submitted without errors");
+  <HistoryRouter {...{ history }}>
+    <Routes>
+      <Route
+        path="*"
+        element={
+          <div className="sp space-x-5 space-y-5 p-10">
+            <NeetoUIButton
+              iconPosition="left"
+              label="Go back"
+              style="secondary"
+              to="/test"
+              type="button"
+            />
+            <Form
+              formikProps={{
+                initialValues: { firstName: "Oliver", lastName: "" },
+                validationSchema: yup.object({
+                  firstName: yup.string().required("First name is required"),
+                  lastName: yup.string().required("Last name is required"),
+                }),
+                onSubmit: () => {
+                  window.alert("Form submitted without errors");
 
-                    return Promise.resolve();
-                  },
-                }}
-                {...args}
-              >
-                <BlockNavigation saveAndContinue={args.saveAndContinue} />
-                <div className="space-y-4">
-                  <Input required label="First name" name="firstName" />
-                  <Input required label="Last name" name="lastName" />
-                  <div className="flex justify-center">
-                    <Button label="Submit" type="submit" />
-                  </div>
+                  return Promise.resolve();
+                },
+              }}
+              {...args}
+            >
+              <BlockNavigation saveAndContinue={args.saveAndContinue} />
+              <div className="space-y-4">
+                <Input required label="First name" name="firstName" />
+                <Input required label="Last name" name="lastName" />
+                <div className="flex justify-center">
+                  <Button label="Submit" type="submit" />
                 </div>
-              </Form>
-            </div>
-          }
-        />
-        {/* eslint-disable-next-line @bigbinary/neeto/use-common-routes */}
-        <Route element={<div>Test</div>} path="/test" />
-      </Routes>
-    </CompatRouter>
-  </Router>
+              </div>
+            </Form>
+          </div>
+        }
+      />
+      {/* eslint-disable-next-line @bigbinary/neeto/use-common-routes */}
+      <Route element={<div>Test</div>} path="/test" />
+    </Routes>
+  </HistoryRouter>
 );
 
 FormikStory.storyName = "BlockNavigation";

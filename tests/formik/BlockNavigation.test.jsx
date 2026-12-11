@@ -1,16 +1,18 @@
 /* eslint-disable @bigbinary/neeto/use-common-routes */
-import React from "react";
+import React, { useMemo } from "react";
 
 import { render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
+import { createMemoryHistory } from "history";
 import { repeat } from "ramda";
-import { MemoryRouter as Router } from "react-router-dom";
-import { CompatRouter, Link, Route, Routes } from "react-router-dom-v5-compat";
+import { Link, Route, Routes } from "react-router";
 import * as yup from "yup";
 
 import BlockNavigation from "formikcomponents/BlockNavigation";
 import Form from "formikcomponents/Form";
 import Input from "formikcomponents/Input";
+
+import HistoryRouter from "../helpers/HistoryRouter";
 
 const firstName = "Oliver",
   lastName = "Smith";
@@ -46,9 +48,11 @@ const TestForm = ({ isDirty, saveAndContinue }) => (
   </>
 );
 
-const TestBlockNavigation = ({ isDirty, saveAndContinue }) => (
-  <Router>
-    <CompatRouter>
+const TestBlockNavigation = ({ isDirty, saveAndContinue }) => {
+  const history = useMemo(() => createMemoryHistory(), []);
+
+  return (
+    <HistoryRouter {...{ history }}>
       <Routes>
         <Route
           element={<TestForm {...{ isDirty, saveAndContinue }} />}
@@ -56,9 +60,9 @@ const TestBlockNavigation = ({ isDirty, saveAndContinue }) => (
         />
         <Route element={<TestComponent />} path="/home" />
       </Routes>
-    </CompatRouter>
-  </Router>
-);
+    </HistoryRouter>
+  );
+};
 
 describe("formik/BlockNavigation", () => {
   let consoleSpy;

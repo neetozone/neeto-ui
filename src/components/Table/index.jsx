@@ -13,7 +13,7 @@ import PropTypes from "prop-types";
 import { assoc, isEmpty, mergeLeft, pluck } from "ramda";
 import ReactDragListView from "react-drag-listview";
 import { useTranslation } from "react-i18next";
-import { useNavigate } from "react-router-dom-v5-compat";
+import { useNavigate } from "react-router";
 
 import { ANTD_LOCALE, ANTD_WAVE_CONFIG } from "components/constants";
 import { useQueryParams, useTimeout } from "hooks";

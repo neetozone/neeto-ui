@@ -1,7 +1,7 @@
 import React from "react";
 
 import classnames from "classnames";
-import { NavLink, useLocation } from "react-router-dom-v5-compat";
+import { NavLink, useLocation } from "react-router";
 
 import NavIconWrapper from "./NavIconWrapper";
 

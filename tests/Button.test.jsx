@@ -2,8 +2,7 @@ import React from "react";
 
 import { render } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { BrowserRouter, MemoryRouter } from "react-router-dom";
-import { CompatRouter, useLocation } from "react-router-dom-v5-compat";
+import { BrowserRouter, MemoryRouter, useLocation } from "react-router";
 
 import { Button } from "components";
 
@@ -68,9 +67,7 @@ describe("Button", () => {
   it("should render a router link when `to` prop is given", () => {
     const { getByRole } = render(
       <BrowserRouter>
-        <CompatRouter>
-          <Button label="Router Link" to="/some-path" />
-        </CompatRouter>
+        <Button label="Router Link" to="/some-path" />
       </BrowserRouter>
     );
     expect(getByRole("link")).toHaveAttribute("href", "/some-path");
@@ -86,13 +83,11 @@ describe("Button", () => {
 
     const { getByRole } = render(
       <MemoryRouter>
-        <CompatRouter>
-          <Button
-            label="Router Link"
-            to={{ pathname: "/next", search: "?a=1", state: { from: "home" } }}
-          />
-          <LocationSpy />
-        </CompatRouter>
+        <Button
+          label="Router Link"
+          to={{ pathname: "/next", search: "?a=1", state: { from: "home" } }}
+        />
+        <LocationSpy />
       </MemoryRouter>
     );
     expect(getByRole("link")).toHaveAttribute("href", "/next?a=1");
@@ -107,14 +102,9 @@ describe("Button", () => {
   it("should resolve a relative `to` against the current URL", () => {
     const { getAllByRole } = render(
       <MemoryRouter initialEntries={["/users/123"]}>
-        <CompatRouter>
-          <Button label="String" to="edit" />
-          <Button
-            label="Object"
-            to={{ pathname: "../teams", search: "?a=1" }}
-          />
-          <Button label="Absolute" to="/settings" />
-        </CompatRouter>
+        <Button label="String" to="edit" />
+        <Button label="Object" to={{ pathname: "../teams", search: "?a=1" }} />
+        <Button label="Absolute" to="/settings" />
       </MemoryRouter>
     );
     const [stringLink, objectLink, absoluteLink] = getAllByRole("link");

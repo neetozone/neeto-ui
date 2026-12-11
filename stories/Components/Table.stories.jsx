@@ -2,8 +2,7 @@ import React, { useEffect, useState, useMemo } from "react";
 
 import { MenuHorizontal } from "neetoicons";
 import { assoc } from "ramda";
-import { BrowserRouter } from "react-router-dom";
-import { CompatRouter } from "react-router-dom-v5-compat";
+import { BrowserRouter } from "react-router";
 
 import { Tooltip, Tag, Avatar, Button, Dropdown, Typography } from "components";
 import NeetoTable from "components/Table";
@@ -520,9 +519,7 @@ const getColumns = (fixed = false) => [
 
 const Table = props => (
   <BrowserRouter>
-    <CompatRouter>
-      <NeetoTable {...props} />
-    </CompatRouter>
+    <NeetoTable {...props} />
   </BrowserRouter>
 );
 
