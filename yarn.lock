@@ -2164,18 +2164,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bigbinary/neeto-cist@npm:1.0.3":
-  version: 1.0.3
-  resolution: "@bigbinary/neeto-cist@npm:1.0.3"
-  peerDependencies:
-    ramda: ^0.29.0
-  bin:
-    dead-code-eliminator: configs/scripts/dead-code-eliminator/index.js
-    remove-unused-translation-keys: configs/scripts/remove-unused-translation-keys/index.js
-  checksum: 10c0/a94e71f2def34407f3c1c521d640adb5b7fe30c887ea9ac0307ad1c0cf105ad67372da7f3ac918a8243f0830c53a248cef927d00b0f2450c8569f09204a39d4c
-  languageName: node
-  linkType: hard
-
 "@bigbinary/neeto-cist@npm:^1.0.4":
   version: 1.0.17
   resolution: "@bigbinary/neeto-cist@npm:1.0.17"
@@ -2279,217 +2267,6 @@ __metadata:
   checksum: 10c0/2899f83826bec8a6ffaa6394bc2f10ad7ac134c3e2c911883428d8d7725457d9e9d421f36625ebe6490522f91c712caab2811ea88711fb8c9b8d7e5f07df425b
   languageName: node
   linkType: hard
-
-"@bigbinary/neeto-datepicker@npm:^1.0.4":
-  version: 1.0.4
-  resolution: "@bigbinary/neeto-datepicker@npm:1.0.4"
-  dependencies:
-    "@babel/runtime": "npm:^7.24.7"
-    "@rc-component/trigger": "npm:^2.0.0"
-    classnames: "npm:^2.2.1"
-    rc-overflow: "npm:^1.3.2"
-    rc-resize-observer: "npm:^1.4.0"
-    rc-util: "npm:^5.43.0"
-  peerDependencies:
-    date-fns: ">= 2.x"
-    dayjs: ">= 1.x"
-    luxon: ">= 3.x"
-    moment: ">= 2.x"
-    react: ">=16.9.0"
-    react-dom: ">=16.9.0"
-  peerDependenciesMeta:
-    date-fns:
-      optional: true
-    dayjs:
-      optional: true
-    luxon:
-      optional: true
-    moment:
-      optional: true
-  checksum: 10c0/ea7c3bca70ff0c8879408fabb54d7730ff64f3268b69619bb53f9e5e9d567361c6d69de2d2a08e1e9b4303f8f307c10e2392474d88a55b0496f474b3c49233b7
-  languageName: node
-  linkType: hard
-
-"@bigbinary/neeto-hotkeys@npm:1.0.4":
-  version: 1.0.4
-  resolution: "@bigbinary/neeto-hotkeys@npm:1.0.4"
-  peerDependencies:
-    "@bigbinary/neeto-cist": "*"
-    "@bigbinary/neeto-commons-frontend": "*"
-    ramda: ^0.29.1
-    react: ^18.2.0
-  checksum: 10c0/8e4bb3f41ef8f95faccb5b5b15ce7d2da2c61d1e3be46c7be81aa2edc206394b6dcca31cb16446457b31639af3665473978ba7d7b82ca6839c5a2e72d3175979
-  languageName: node
-  linkType: hard
-
-"@bigbinary/neeto-icons@npm:1.20.64":
-  version: 1.20.64
-  resolution: "@bigbinary/neeto-icons@npm:1.20.64"
-  peerDependencies:
-    react: 18.3.1
-    react-dom: 18.3.1
-  checksum: 10c0/03fff40989f42ea0cb561eb1f080d198a8c8d4ea1a31caf4bf72e1eec4efd76c0471088a6952ca9b8f3db164b4b4bcba888cda355064b544a25db8db964eddda
-  languageName: node
-  linkType: hard
-
-"@bigbinary/neetoui@workspace:.":
-  version: 0.0.0-use.local
-  resolution: "@bigbinary/neetoui@workspace:."
-  dependencies:
-    "@babel/core": "npm:^7.19.1"
-    "@babel/eslint-parser": "npm:7.17.0"
-    "@babel/plugin-transform-runtime": "npm:^7.19.1"
-    "@babel/preset-env": "npm:7.17.10"
-    "@babel/preset-react": "npm:7.16.7"
-    "@babel/preset-typescript": "npm:^7.18.6"
-    "@babel/runtime": "npm:7.19.0"
-    "@bigbinary/babel-preset-neeto": "npm:^1.0.3"
-    "@bigbinary/eslint-plugin-neeto": "npm:1.5.8"
-    "@bigbinary/neeto-cist": "npm:1.0.3"
-    "@bigbinary/neeto-commons-frontend": "npm:^3.0.10"
-    "@bigbinary/neeto-datepicker": "npm:^1.0.4"
-    "@bigbinary/neeto-hotkeys": "npm:1.0.4"
-    "@bigbinary/neeto-icons": "npm:1.20.64"
-    "@reach/auto-id": "npm:0.15.0"
-    "@rollup/plugin-alias": "npm:^5.1.1"
-    "@rollup/plugin-babel": "npm:^6.0.4"
-    "@rollup/plugin-commonjs": "npm:^28.0.0"
-    "@rollup/plugin-json": "npm:^6.1.0"
-    "@rollup/plugin-node-resolve": "npm:^15.3.0"
-    "@rollup/plugin-replace": "npm:^6.0.1"
-    "@storybook/addon-docs": "npm:^9.0.18"
-    "@storybook/blocks": "npm:^8.6.14"
-    "@storybook/preset-scss": "npm:^1.0.3"
-    "@storybook/react-webpack5": "npm:^9.0.18"
-    "@svgr/rollup": "npm:^8.1.0"
-    "@testing-library/dom": "npm:^10.4.0"
-    "@testing-library/jest-dom": "npm:6.6.3"
-    "@testing-library/react": "npm:16.3.0"
-    "@testing-library/user-event": "npm:14.6.1"
-    "@tippyjs/react": "npm:4.2.6"
-    "@vueless/storybook-dark-mode": "npm:^9.0.6"
-    antd: "npm:5.16.0"
-    autoprefixer: "npm:10.4.20"
-    avvvatars-react: "npm:^0.4.2"
-    babel-jest: "npm:30.0.4"
-    babel-loader: "npm:^8.2.5"
-    babel-plugin-dynamic-import-node: "npm:^2.3.3"
-    babel-plugin-import: "npm:^1.13.8"
-    babel-plugin-istanbul: "npm:^6.1.1"
-    babel-plugin-js-logger: "npm:1.0.17"
-    babel-plugin-macros: "npm:3.1.0"
-    babel-plugin-preval: "npm:^5.1.0"
-    babel-plugin-transform-imports: "npm:^2.0.0"
-    babel-plugin-transform-react-remove-prop-types: "npm:0.4.24"
-    babel-preset-react: "npm:6.24.1"
-    babel-preset-typescript: "npm:^7.0.0-alpha.19"
-    classnames: "npm:2.2.1"
-    css-loader: "npm:4.3.0"
-    cssnano: "npm:4.1.11"
-    dayjs: "npm:1.11.10"
-    eslint: "npm:8.14.0"
-    eslint-config-prettier: "npm:8.5.0"
-    eslint-plugin-cypress: "npm:2.12.1"
-    eslint-plugin-import: "npm:2.26.0"
-    eslint-plugin-jam3: "npm:0.2.3"
-    eslint-plugin-json: "npm:3.1.0"
-    eslint-plugin-no-unsanitized: "npm:^4.0.2"
-    eslint-plugin-prettier: "npm:4.0.0"
-    eslint-plugin-promise: "npm:6.0.0"
-    eslint-plugin-react: "npm:7.29.4"
-    eslint-plugin-react-hooks: "npm:4.5.0"
-    eslint-plugin-security: "npm:^1.7.1"
-    eslint-plugin-sonarjs: "npm:^0.21.0"
-    eslint-plugin-storybook: "npm:^0.9.0"
-    eslint-plugin-unused-imports: "npm:2.0.0"
-    eslint-plugin-xss: "npm:^0.1.12"
-    express: "npm:^4.18.2"
-    formik: "npm:2.2.0"
-    framer-motion: "npm:11.2.14"
-    globby: "npm:^14.1.0"
-    history: "npm:4.10.1"
-    husky: "npm:7.0.1"
-    i18next: "npm:26.3.4"
-    identity-obj-proxy: "npm:3.0.0"
-    jest: "npm:30.0.4"
-    jest-environment-jsdom: "npm:30.0.4"
-    jest-fail-on-console: "npm:^3.3.1"
-    linkify-react: "npm:4.3.2"
-    linkifyjs: "npm:4.3.2"
-    lint-staged: "npm:11.0.0"
-    monaco-editor: "npm:^0.52.0"
-    monaco-editor-webpack-plugin: "npm:^7.1.0"
-    postcss: "npm:8.5.25"
-    postcss-import: "npm:^15.0.0"
-    postcss-loader: "npm:^7.0.1"
-    postcss-preset-env: "npm:7.8.2"
-    prettier: "npm:2.6.2"
-    prettier-plugin-tailwindcss: "npm:0.1.10"
-    prop-types: "npm:15.8.1"
-    qs: "npm:^6.11.2"
-    ramda: "npm:^0.29.0"
-    raw-loader: "npm:4.0.2"
-    react: "npm:19.3.1"
-    react-colorful: "npm:^5.6.1"
-    react-dom: "npm:19.3.1"
-    react-drag-listview: "npm:^2.0.0"
-    react-i18next: "npm:11.16.8"
-    react-live: "npm:^4.1.7"
-    react-monaco-editor: "npm:^0.58.0"
-    react-resizable: "npm:^3.0.4"
-    react-router: "npm:7.18.7"
-    react-select: "npm:5.6.0"
-    react-toastify: "npm:9.0.1"
-    rfs: "npm:^10.0.0"
-    rollup: "npm:^4.24.0"
-    rollup-plugin-cleaner: "npm:^1.0.0"
-    rollup-plugin-copy: "npm:^3.5.0"
-    rollup-plugin-peer-deps-external: "npm:^2.2.4"
-    rollup-plugin-styles: "npm:^4.0.0"
-    sass: "npm:1.26.11"
-    sass-loader: "npm:10.0.2"
-    storybook: "npm:^9.0.18"
-    storybook-addon-designs: "npm:^6.3.1"
-    storybook-addon-rtl: "npm:^2.0.0"
-    style-loader: "npm:1.2.1"
-    tailwindcss: "npm:^3.4.1"
-    tinycolor2: "npm:^1.4.2"
-    tippy.js: "npm:6.3.7"
-    use-eye-dropper: "npm:^1.4.3"
-    yup: "npm:1.7.1"
-    zustand: "npm:4.3.2"
-  peerDependencies:
-    "@babel/runtime": 7.19.0
-    "@bigbinary/neeto-cist": 1.0.3
-    "@bigbinary/neeto-commons-frontend": ^3.0.10
-    "@bigbinary/neeto-datepicker": ^1.0.4
-    "@bigbinary/neeto-hotkeys": 1.0.4
-    "@bigbinary/neeto-icons": 1.20.64
-    "@tippyjs/react": 4.2.6
-    antd: 5.16.0
-    avvvatars-react: ^0.4.2
-    classnames: 2.2.1
-    dayjs: 1.11.10
-    formik: 2.2.0
-    framer-motion: 11.2.14 || ^12.0.0
-    i18next: 26.3.4
-    linkify-react: 4.3.2
-    linkifyjs: 4.3.2
-    qs: ^6.11.2
-    ramda: ^0.29.0
-    react: ^18.2.0 || ^19.0.0
-    react-colorful: ^5.6.1
-    react-dom: ^18.2.0 || ^19.0.0
-    react-drag-listview: ^2.0.0
-    react-i18next: 11.16.8
-    react-resizable: ^3.0.4
-    react-router: ^7.18.7
-    react-toastify: 9.0.1
-    tippy.js: 6.3.7
-    yup: ^0.32.11 || ^1.0.0
-    zustand: 4.3.2
-  languageName: unknown
-  linkType: soft
 
 "@csstools/color-helpers@npm:^5.1.0":
   version: 5.1.0
@@ -3630,6 +3407,229 @@ __metadata:
   checksum: 10c0/6d07922c0613aab30c6a497f4df297ca7c54e5b480e00035e0209b872d5c6aab7162fc49477267556109c2c7ed1eb9c65a174e27e9b87568106a87b0a6e3ca7d
   languageName: node
   linkType: hard
+
+"@neetohq/neeto-cist@npm:@bigbinary/neeto-cist@1.0.3":
+  version: 1.0.3
+  resolution: "@bigbinary/neeto-cist@npm:1.0.3"
+  peerDependencies:
+    ramda: ^0.29.0
+  bin:
+    dead-code-eliminator: configs/scripts/dead-code-eliminator/index.js
+    remove-unused-translation-keys: configs/scripts/remove-unused-translation-keys/index.js
+  checksum: 10c0/a94e71f2def34407f3c1c521d640adb5b7fe30c887ea9ac0307ad1c0cf105ad67372da7f3ac918a8243f0830c53a248cef927d00b0f2450c8569f09204a39d4c
+  languageName: node
+  linkType: hard
+
+"@neetohq/neeto-datepicker@npm:@bigbinary/neeto-datepicker@^1.0.4":
+  version: 1.0.4
+  resolution: "@bigbinary/neeto-datepicker@npm:1.0.4"
+  dependencies:
+    "@babel/runtime": "npm:^7.24.7"
+    "@rc-component/trigger": "npm:^2.0.0"
+    classnames: "npm:^2.2.1"
+    rc-overflow: "npm:^1.3.2"
+    rc-resize-observer: "npm:^1.4.0"
+    rc-util: "npm:^5.43.0"
+  peerDependencies:
+    date-fns: ">= 2.x"
+    dayjs: ">= 1.x"
+    luxon: ">= 3.x"
+    moment: ">= 2.x"
+    react: ">=16.9.0"
+    react-dom: ">=16.9.0"
+  peerDependenciesMeta:
+    date-fns:
+      optional: true
+    dayjs:
+      optional: true
+    luxon:
+      optional: true
+    moment:
+      optional: true
+  checksum: 10c0/ea7c3bca70ff0c8879408fabb54d7730ff64f3268b69619bb53f9e5e9d567361c6d69de2d2a08e1e9b4303f8f307c10e2392474d88a55b0496f474b3c49233b7
+  languageName: node
+  linkType: hard
+
+"@neetohq/neeto-hotkeys@npm:@bigbinary/neeto-hotkeys@1.0.4":
+  version: 1.0.4
+  resolution: "@bigbinary/neeto-hotkeys@npm:1.0.4"
+  peerDependencies:
+    "@bigbinary/neeto-cist": "*"
+    "@bigbinary/neeto-commons-frontend": "*"
+    ramda: ^0.29.1
+    react: ^18.2.0
+  checksum: 10c0/8e4bb3f41ef8f95faccb5b5b15ce7d2da2c61d1e3be46c7be81aa2edc206394b6dcca31cb16446457b31639af3665473978ba7d7b82ca6839c5a2e72d3175979
+  languageName: node
+  linkType: hard
+
+"@neetohq/neeto-icons@npm:@bigbinary/neeto-icons@1.20.64":
+  version: 1.20.64
+  resolution: "@bigbinary/neeto-icons@npm:1.20.64"
+  peerDependencies:
+    react: 18.3.1
+    react-dom: 18.3.1
+  checksum: 10c0/03fff40989f42ea0cb561eb1f080d198a8c8d4ea1a31caf4bf72e1eec4efd76c0471088a6952ca9b8f3db164b4b4bcba888cda355064b544a25db8db964eddda
+  languageName: node
+  linkType: hard
+
+"@neetohq/neetoui@workspace:.":
+  version: 0.0.0-use.local
+  resolution: "@neetohq/neetoui@workspace:."
+  dependencies:
+    "@babel/core": "npm:^7.19.1"
+    "@babel/eslint-parser": "npm:7.17.0"
+    "@babel/plugin-transform-runtime": "npm:^7.19.1"
+    "@babel/preset-env": "npm:7.17.10"
+    "@babel/preset-react": "npm:7.16.7"
+    "@babel/preset-typescript": "npm:^7.18.6"
+    "@babel/runtime": "npm:7.19.0"
+    "@bigbinary/babel-preset-neeto": "npm:^1.0.3"
+    "@bigbinary/eslint-plugin-neeto": "npm:1.5.8"
+    "@bigbinary/neeto-commons-frontend": "npm:^3.0.10"
+    "@neetohq/neeto-cist": "npm:@bigbinary/neeto-cist@1.0.3"
+    "@neetohq/neeto-datepicker": "npm:@bigbinary/neeto-datepicker@^1.0.4"
+    "@neetohq/neeto-hotkeys": "npm:@bigbinary/neeto-hotkeys@1.0.4"
+    "@neetohq/neeto-icons": "npm:@bigbinary/neeto-icons@1.20.64"
+    "@reach/auto-id": "npm:0.15.0"
+    "@rollup/plugin-alias": "npm:^5.1.1"
+    "@rollup/plugin-babel": "npm:^6.0.4"
+    "@rollup/plugin-commonjs": "npm:^28.0.0"
+    "@rollup/plugin-json": "npm:^6.1.0"
+    "@rollup/plugin-node-resolve": "npm:^15.3.0"
+    "@rollup/plugin-replace": "npm:^6.0.1"
+    "@storybook/addon-docs": "npm:^9.0.18"
+    "@storybook/blocks": "npm:^8.6.14"
+    "@storybook/preset-scss": "npm:^1.0.3"
+    "@storybook/react-webpack5": "npm:^9.0.18"
+    "@svgr/rollup": "npm:^8.1.0"
+    "@testing-library/dom": "npm:^10.4.0"
+    "@testing-library/jest-dom": "npm:6.6.3"
+    "@testing-library/react": "npm:16.3.0"
+    "@testing-library/user-event": "npm:14.6.1"
+    "@tippyjs/react": "npm:4.2.6"
+    "@vueless/storybook-dark-mode": "npm:^9.0.6"
+    antd: "npm:5.16.0"
+    autoprefixer: "npm:10.4.20"
+    avvvatars-react: "npm:^0.4.2"
+    babel-jest: "npm:30.0.4"
+    babel-loader: "npm:^8.2.5"
+    babel-plugin-dynamic-import-node: "npm:^2.3.3"
+    babel-plugin-import: "npm:^1.13.8"
+    babel-plugin-istanbul: "npm:^6.1.1"
+    babel-plugin-js-logger: "npm:1.0.17"
+    babel-plugin-macros: "npm:3.1.0"
+    babel-plugin-preval: "npm:^5.1.0"
+    babel-plugin-transform-imports: "npm:^2.0.0"
+    babel-plugin-transform-react-remove-prop-types: "npm:0.4.24"
+    babel-preset-react: "npm:6.24.1"
+    babel-preset-typescript: "npm:^7.0.0-alpha.19"
+    classnames: "npm:2.2.1"
+    css-loader: "npm:4.3.0"
+    cssnano: "npm:4.1.11"
+    dayjs: "npm:1.11.10"
+    eslint: "npm:8.14.0"
+    eslint-config-prettier: "npm:8.5.0"
+    eslint-plugin-cypress: "npm:2.12.1"
+    eslint-plugin-import: "npm:2.26.0"
+    eslint-plugin-jam3: "npm:0.2.3"
+    eslint-plugin-json: "npm:3.1.0"
+    eslint-plugin-no-unsanitized: "npm:^4.0.2"
+    eslint-plugin-prettier: "npm:4.0.0"
+    eslint-plugin-promise: "npm:6.0.0"
+    eslint-plugin-react: "npm:7.29.4"
+    eslint-plugin-react-hooks: "npm:4.5.0"
+    eslint-plugin-security: "npm:^1.7.1"
+    eslint-plugin-sonarjs: "npm:^0.21.0"
+    eslint-plugin-storybook: "npm:^0.9.0"
+    eslint-plugin-unused-imports: "npm:2.0.0"
+    eslint-plugin-xss: "npm:^0.1.12"
+    express: "npm:^4.18.2"
+    formik: "npm:2.2.0"
+    framer-motion: "npm:11.2.14"
+    globby: "npm:^14.1.0"
+    history: "npm:4.10.1"
+    husky: "npm:7.0.1"
+    i18next: "npm:26.3.4"
+    identity-obj-proxy: "npm:3.0.0"
+    jest: "npm:30.0.4"
+    jest-environment-jsdom: "npm:30.0.4"
+    jest-fail-on-console: "npm:^3.3.1"
+    linkify-react: "npm:4.3.2"
+    linkifyjs: "npm:4.3.2"
+    lint-staged: "npm:11.0.0"
+    monaco-editor: "npm:^0.52.0"
+    monaco-editor-webpack-plugin: "npm:^7.1.0"
+    postcss: "npm:8.5.25"
+    postcss-import: "npm:^15.0.0"
+    postcss-loader: "npm:^7.0.1"
+    postcss-preset-env: "npm:7.8.2"
+    prettier: "npm:2.6.2"
+    prettier-plugin-tailwindcss: "npm:0.1.10"
+    prop-types: "npm:15.8.1"
+    qs: "npm:^6.11.2"
+    ramda: "npm:^0.29.0"
+    raw-loader: "npm:4.0.2"
+    react: "npm:19.3.1"
+    react-colorful: "npm:^5.6.1"
+    react-dom: "npm:19.3.1"
+    react-drag-listview: "npm:^2.0.0"
+    react-i18next: "npm:11.16.8"
+    react-live: "npm:^4.1.7"
+    react-monaco-editor: "npm:^0.58.0"
+    react-resizable: "npm:^3.0.4"
+    react-router: "npm:7.18.7"
+    react-select: "npm:5.6.0"
+    react-toastify: "npm:9.0.1"
+    rfs: "npm:^10.0.0"
+    rollup: "npm:^4.24.0"
+    rollup-plugin-cleaner: "npm:^1.0.0"
+    rollup-plugin-copy: "npm:^3.5.0"
+    rollup-plugin-peer-deps-external: "npm:^2.2.4"
+    rollup-plugin-styles: "npm:^4.0.0"
+    sass: "npm:1.26.11"
+    sass-loader: "npm:10.0.2"
+    storybook: "npm:^9.0.18"
+    storybook-addon-designs: "npm:^6.3.1"
+    storybook-addon-rtl: "npm:^2.0.0"
+    style-loader: "npm:1.2.1"
+    tailwindcss: "npm:^3.4.1"
+    tinycolor2: "npm:^1.4.2"
+    tippy.js: "npm:6.3.7"
+    use-eye-dropper: "npm:^1.4.3"
+    yup: "npm:1.7.1"
+    zustand: "npm:4.3.2"
+  peerDependencies:
+    "@babel/runtime": 7.19.0
+    "@bigbinary/neeto-commons-frontend": ^3.0.10
+    "@neetohq/neeto-cist": ^10.0.0
+    "@neetohq/neeto-datepicker": ^10.0.0
+    "@neetohq/neeto-hotkeys": ^10.0.0
+    "@neetohq/neeto-icons": ^10.0.0
+    "@tippyjs/react": 4.2.6
+    antd: 5.16.0
+    avvvatars-react: ^0.4.2
+    classnames: 2.2.1
+    dayjs: 1.11.10
+    formik: 2.2.0
+    framer-motion: 11.2.14 || ^12.0.0
+    i18next: 26.3.4
+    linkify-react: 4.3.2
+    linkifyjs: 4.3.2
+    qs: ^6.11.2
+    ramda: ^0.29.0
+    react: ^18.2.0 || ^19.0.0
+    react-colorful: ^5.6.1
+    react-dom: ^18.2.0 || ^19.0.0
+    react-drag-listview: ^2.0.0
+    react-i18next: 11.16.8
+    react-resizable: ^3.0.4
+    react-router: ^7.18.7
+    react-toastify: 9.0.1
+    tippy.js: 6.3.7
+    yup: ^0.32.11 || ^1.0.0
+    zustand: 4.3.2
+  languageName: unknown
+  linkType: soft
 
 "@nodelib/fs.scandir@npm:2.1.5":
   version: 2.1.5

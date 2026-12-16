@@ -7,7 +7,7 @@ import { Button, Dropdown, Tag, Input, Typography } from "components";
 import { EVENT_BUBBLING_CAPTURING } from "./constants";
 
 const description = `
-\`import { Dropdown } from "@bigbinary/neetoui";\`
+\`import { Dropdown } from "@neetohq/neetoui";\`
 
 \`Dropdown\` presents a list of options in a menu that can be expanded when
 clicked, allowing users to select one option from the list.

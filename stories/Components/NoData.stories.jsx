@@ -4,7 +4,7 @@ import Button from "components/Button";
 import NoData from "components/NoData";
 
 const description = `
-\`import { NoData } from "@bigbinary/neetoui";\`
+\`import { NoData } from "@neetohq/neetoui";\`
 
 \`NoData\` is displayed when there is no relevant data to show in a specific
 context, providing a visual message to inform users that data is absent or

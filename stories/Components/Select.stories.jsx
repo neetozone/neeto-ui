@@ -10,7 +10,7 @@ import { Select as FormikSelect } from "formikcomponents";
 import { FORMIK_SELECT } from "../constants";
 
 const description = `
-\`import { Select } from "@bigbinary/neetoui";\`
+\`import { Select } from "@neetohq/neetoui";\`
 
 A \`Select\` component allows users to choose an option from a list of predefined
 choices, presented as a dropdown menu.
@@ -620,7 +620,7 @@ FormikSelectStory.parameters = {
   docs: {
     description: {
       story:
-        "`import { Select as FormikSelect } from '@bigbinary/neetoui/formik';`",
+        "`import { Select as FormikSelect } from '@neetohq/neetoui/formik';`",
     },
     source: { code: FORMIK_SELECT },
   },

@@ -6,7 +6,7 @@ import { ActionBlock, Input } from "formikcomponents";
 import Form from "formikcomponents/Form";
 
 const description = `
-\`import { ActionBlock } from "@bigbinary/neetoui/formik";\`
+\`import { ActionBlock } from "@neetohq/neetoui/formik";\`
 
 The neetoUI \`ActionBlock\` component serves as a standardized footer element for Formik forms.
 It features a primary and secondary button, both fully customizable to suit various form needs.

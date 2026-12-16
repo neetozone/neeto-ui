@@ -15,7 +15,7 @@ import {
 import { EMAILS } from "./constants";
 
 const description = `
-\`import { MultiEmailInput } from "@bigbinary/neetoui";\`
+\`import { MultiEmailInput } from "@neetohq/neetoui";\`
 
 \`MultiEmailInput\` allows users to input multiple email addresses in a single
 input field.

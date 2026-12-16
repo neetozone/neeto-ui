@@ -4,7 +4,7 @@ import Switch from "components/Switch";
 import ToolTip from "components/Tooltip";
 
 const description = `
-\`import { Switch } from "@bigbinary/neetoui";\`
+\`import { Switch } from "@neetohq/neetoui";\`
 
 \`Switch\` allows users to alternate between two states, typically on and off,
 with a single action.

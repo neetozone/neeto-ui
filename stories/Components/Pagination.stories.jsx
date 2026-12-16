@@ -5,7 +5,7 @@ import { BrowserRouter } from "react-router";
 import Pagination from "components/Pagination";
 
 const description = `
-\`import { Pagination } from "@bigbinary/neetoui";\`
+\`import { Pagination } from "@neetohq/neetoui";\`
 
 \`Pagination\` allows users to navigate through a large set of content by dividing
 it into smaller, manageable pages.

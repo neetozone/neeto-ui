@@ -7,7 +7,7 @@ import Button from "components/Button";
 import { icons } from "../constants";
 
 const description = `
-\`import { Button } from "@bigbinary/neetoui";\`
+\`import { Button } from "@neetohq/neetoui";\`
 
 \`Button\` allows users to trigger actions or functions with a single click.
 `;

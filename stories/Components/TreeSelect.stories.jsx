@@ -8,7 +8,7 @@ import TreeSelect from "components/TreeSelect";
 import { TreeSelect as FormikTreeSelect, Form } from "formikcomponents";
 
 const description = `
-\`import { TreeSelect } from "@bigbinary/neetoui";\`
+\`import { TreeSelect } from "@neetohq/neetoui";\`
 
 We use antd TreeSelect under the hood. For more customization options, see
 [TreeSelect](https://ant.design/components/tree-select).

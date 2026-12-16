@@ -3,7 +3,7 @@ import React, { useRef } from "react";
 import { Button, Typography, Popover } from "components";
 
 const description = `
-\`import { Popover } from "@bigbinary/neetoui";\`
+\`import { Popover } from "@neetohq/neetoui";\`
 
 \`Popover\` appears as a floating card when triggered by clicking or hovering over
 a specific element, providing supplementary information or options related to

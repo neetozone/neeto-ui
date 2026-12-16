@@ -3,7 +3,7 @@ import React from "react";
 import Kbd from "components/Kbd";
 
 const description = `
-\`import { Kbd } from "@bigbinary/neetoui";\`
+\`import { Kbd } from "@neetohq/neetoui";\`
 
 \`Kbd\` represents user keyboard input within a document. It's typically used to
 display keyboard shortcuts, key presses, or other keyboard-related information

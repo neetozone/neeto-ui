@@ -183,7 +183,7 @@ describe("Toastr", () => {
         <ToastContainer />
         <Button
           label="Info Toastr"
-          onClick={() => Toastr.info("https://github.com/bigbinary/neeto-ui")}
+          onClick={() => Toastr.info("https://github.com/neetozone/neeto-ui")}
         />
       </>
     );
@@ -192,7 +192,7 @@ describe("Toastr", () => {
     const link = await screen.findByRole("link");
     expect(link).toHaveAttribute(
       "href",
-      "https://github.com/bigbinary/neeto-ui"
+      "https://github.com/neetozone/neeto-ui"
     );
   });
 

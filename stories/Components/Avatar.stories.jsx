@@ -7,7 +7,7 @@ const onClick = () => {
 };
 
 const description = `
-\`import { Avatar } from "@bigbinary/neetoui";\`
+\`import { Avatar } from "@neetohq/neetoui";\`
 
 \`Avatar\` is a graphical representation, usually an image or icon, that
 represents a user or entity in a digital environment.

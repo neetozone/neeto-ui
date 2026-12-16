@@ -7,7 +7,7 @@ If you want to use a custom component element as a child of the Tooltip, ensure 
 
 \`\`\`
 import React, { forwardRef } from 'react';
-import { Tooltip } from '@bigbinary/neetoui';
+import { Tooltip } from '@neetohq/neetoui';
 
 const ThisWontWork = () => {
   return <button>Reference</button>;
@@ -36,7 +36,7 @@ const metadata = {
     docs: {
       description: {
         component:
-          '`import { Tooltip } from "@bigbinary/neetoui";` \n\n `Tooltip` is a small, informational pop-up that appears when users hover their cursor over an element.',
+          '`import { Tooltip } from "@neetohq/neetoui";` \n\n `Tooltip` is a small, informational pop-up that appears when users hover their cursor over an element.',
       },
     },
     design: {

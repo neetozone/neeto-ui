@@ -6,7 +6,7 @@ import Modal from "components/Modal";
 import Typography from "components/Typography";
 
 const description = `
-\`import { Modal } from "@bigbinary/neetoui";\`
+\`import { Modal } from "@neetohq/neetoui";\`
 
 The \`Modal\` temporarily overlays the main content of a web page to display
 supplementary information, prompt user actions, or present messages, and

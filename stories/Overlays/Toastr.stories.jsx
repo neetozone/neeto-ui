@@ -8,7 +8,7 @@ import Button from "components/Button";
 import Toastr from "components/Toastr";
 
 const description = `
-\`import { Toastr } from "@bigbinary/neetoui";\`
+\`import { Toastr } from "@neetohq/neetoui";\`
 
 \`Toastr\` is a user interface component that displays transient messages near the
 edge of the screen and then fades away after a short duration, providing a
@@ -76,7 +76,7 @@ const Toastrs = ({}) => {
             onClick={() =>
               Toastr.error(
                 Error(
-                  "Some error occured! Please visit https://github.com/bigbinary/neeto-ui."
+                  "Some error occured! Please visit https://github.com/neetozone/neeto-ui."
                 )
               )
             }
@@ -204,7 +204,7 @@ const CSSCustomization = () => {
             onClick={() =>
               Toastr.error(
                 Error(
-                  "Some error occured! Please visit https://github.com/bigbinary/neeto-ui."
+                  "Some error occured! Please visit https://github.com/neetozone/neeto-ui."
                 )
               )
             }

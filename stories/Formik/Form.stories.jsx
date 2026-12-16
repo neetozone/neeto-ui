@@ -6,7 +6,7 @@ import { Input, Button } from "formikcomponents";
 import Form from "formikcomponents/Form";
 
 const description = `
-\`import { Form } from "@bigbinary/neetoui/formik";\`
+\`import { Form } from "@neetohq/neetoui/formik";\`
 
 The neetoUI \`Form\` component serves as an abstraction layer for the \`Formik\` and
 \`Form\` components in the \`formik\` library.

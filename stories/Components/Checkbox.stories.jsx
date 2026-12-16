@@ -3,7 +3,7 @@ import React from "react";
 import Checkbox from "components/Checkbox";
 
 const description = `
-\`import { Checkbox } from "@bigbinary/neetoui";\`
+\`import { Checkbox } from "@neetohq/neetoui";\`
 
 \`Checkbox\` allows users to select multiple items from a list or mark a single
 item as selected with a simple click.

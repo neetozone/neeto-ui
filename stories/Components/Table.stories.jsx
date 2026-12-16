@@ -10,7 +10,7 @@ import NeetoTable from "components/Table";
 import { getTableSource, TABLE_DATA, SIMPLE_TABLE_DATA } from "../constants";
 
 const description = `
-\`import { Table } from "@bigbinary/neetoui";\`
+\`import { Table } from "@neetohq/neetoui";\`
 
 \`Table\` is an arrangement of rows and columns used to display data in a
 structured and readable format.

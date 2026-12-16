@@ -14,7 +14,7 @@ import HistoryRouter from "../../tests/helpers/HistoryRouter";
 const history = createBrowserHistory();
 
 const description = `
-\`import { BlockNavigation } from "@bigbinary/neetoui/formik";\`
+\`import { BlockNavigation } from "@neetohq/neetoui/formik";\`
 
 The neetoUI \`BlockNavigation\` component is used to prevent navigation when there
 are unsaved changes. It is designed to enhance the user experience by alerting
