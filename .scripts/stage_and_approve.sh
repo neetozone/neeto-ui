@@ -31,13 +31,16 @@ wait_for_fresh_code() {
 
 : "${NPM_TOTP_SEED:?is not set. Add it as a NeetoCI variable}"
 
-PUBLISH_OUTPUT=$($NPM stage publish --access restricted "$@" --json)
+PUBLISH_OUTPUT=$($NPM stage publish --access restricted "$@" --json) || {
+  echo "$PUBLISH_OUTPUT"
+  exit 1
+}
 read -r STAGE_ID SHASUM < <(printf '%s' "$PUBLISH_OUTPUT" | node -e '
   let input = "";
   process.stdin.on("data", chunk => (input += chunk)).on("end", () => {
     const result = JSON.parse(input.slice(input.indexOf("{")));
     const entry = result.stageId ? result : Object.values(result)[0];
-    process.stdout.write(`${entry.stageId} ${entry.shasum}`);
+    process.stdout.write(`${entry.stageId} ${entry.shasum}\n`);
   });
 ')
 echo "Staged $EXPECTED_NAME@$EXPECTED_VERSION with id $STAGE_ID"
@@ -46,7 +49,7 @@ read -r STAGED_NAME STAGED_VERSION STAGED_SHASUM < <($NPM stage view "$STAGE_ID"
   let input = "";
   process.stdin.on("data", chunk => (input += chunk)).on("end", () => {
     const item = JSON.parse(input.slice(input.indexOf("{")));
-    process.stdout.write(`${item.packageName} ${item.version} ${item.shasum}`);
+    process.stdout.write(`${item.packageName} ${item.version} ${item.shasum}\n`);
   });
 ')
 if [ "$STAGED_NAME" != "$EXPECTED_NAME" ] || [ "$STAGED_VERSION" != "$EXPECTED_VERSION" ] || [ "$STAGED_SHASUM" != "$SHASUM" ]; then
