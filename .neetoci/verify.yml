@@ -27,7 +27,7 @@ global_job_config:
   setup:
     - checkout
     - cache restore
-    - neetoci-version node 22.23.4
+    - neetoci-version node 26.15.0
     - corepack enable
     - yarn set version 4.9.2
     - yarn install
