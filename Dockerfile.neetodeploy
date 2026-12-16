@@ -34,7 +34,7 @@ ENV YARN_CACHE_FOLDER=/var/cache/neeto-yarn \
     HUSKY=0 \
     COREPACK_HOME=/usr/local/share/corepack \
     COREPACK_ENABLE_DOWNLOAD_PROMPT=0
-RUN { command -v corepack > /dev/null || npm install -g --no-fund --no-audit corepack@0.37.0; } \
+RUN { command -v corepack > /dev/null || npm install -g --force --no-fund --no-audit corepack@0.37.0; } \
   && mkdir -p "$COREPACK_HOME" && corepack enable yarn \
   && if node -e 'process.exit(require("./package.json")?.packageManager ? 0 : 1)'; then corepack install; fi \
   && chmod -R a+rX "$COREPACK_HOME"
