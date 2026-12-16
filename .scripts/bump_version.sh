@@ -23,7 +23,7 @@ bump_package() {
   yarn bundle
   handle_error "yarn bundle"
   yarn version "$VERSION_LABEL"
-  yarn npm publish --access public
+  yarn npm publish --access restricted
   handle_error "yarn npm publish"
 }
 
