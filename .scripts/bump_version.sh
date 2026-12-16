@@ -24,7 +24,7 @@ bump_package() {
   handle_error "yarn bundle"
   yarn version "$VERSION_LABEL"
   echo "//registry.npmjs.org/:_authToken=${NPM_TOKEN:?is not set. Add it as a NeetoCI variable}" >~/.npmrc
-  npx -y npm@11 stage publish --access restricted
+  npx -y npm@11.21.3 stage publish --access restricted
   handle_error "npm stage publish"
 }
 
