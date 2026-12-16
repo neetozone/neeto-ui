@@ -23,7 +23,7 @@ const DEFAULT_COLORS = [
 ];
 
 const description = `
-\`import { ColorPicker } from "@bigbinary/neetoui";\`
+\`import { ColorPicker } from "@neetohq/neetoui";\`
 
 \`ColorPicker\` allows users to select and choose colors.
 `;

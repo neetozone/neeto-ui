@@ -3,7 +3,7 @@ import React, { useState } from "react";
 import Stepper from "components/Stepper";
 
 const description = `
-\`import { Stepper } from "@bigbinary/neetoui";\`
+\`import { Stepper } from "@neetohq/neetoui";\`
 
 Use \`Stepper\` to help users keep track of their progress when completing a
 specific task divided in a set of steps.

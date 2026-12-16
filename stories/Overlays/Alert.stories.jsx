@@ -4,7 +4,7 @@ import Alert from "components/Alert";
 import Button from "components/Button";
 
 const description = `
-\`import { Alert } from "@bigbinary/neetoui";\`
+\`import { Alert } from "@neetohq/neetoui";\`
 
 \`Alert\` is a specific type of modal dialog that is used to display important
 alerts, messages, or notifications to users, typically to convey critical

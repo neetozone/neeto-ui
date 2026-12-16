@@ -23,8 +23,9 @@ bump_package() {
   yarn bundle
   handle_error "yarn bundle"
   yarn version "$VERSION_LABEL"
-  yarn npm publish --access public
-  handle_error "yarn npm publish"
+  echo "//registry.npmjs.org/:_authToken=${NPM_TOKEN:?is not set. Add it as a NeetoCI variable}" >~/.npmrc
+  bash "$(git rev-parse --show-toplevel)/.scripts/stage_and_approve.sh"
+  handle_error "npm stage publish"
 }
 
 raise_pr() {

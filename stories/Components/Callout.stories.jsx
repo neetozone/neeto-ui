@@ -5,7 +5,7 @@ import { Warning, CloseCircle, CheckCircle, Info } from "neetoicons";
 import Callout from "components/Callout";
 
 const description = `
-\`import { Callout } from "@bigbinary/neetoui";\`
+\`import { Callout } from "@neetohq/neetoui";\`
 
 \`Callout\` is a visually distinct element used to draw attention to important
 information, messages, or notifications on a web page.

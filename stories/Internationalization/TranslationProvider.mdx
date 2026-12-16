@@ -19,7 +19,7 @@ your application, simply wrap your entire application with the
 `TranslationProvider` component as shown below.
 
 ```jsx
-import TranslationProvider from "@bigbinary/neetoui/TranslationProvider";
+import TranslationProvider from "@neetohq/neetoui/TranslationProvider";
 
 const App = () => (
   <TranslationProvider>
@@ -34,7 +34,7 @@ corresponding language code. For example, to select Spanish, pass the "es" code
 to the `language` prop of the `TranslationProvider` component as show below.
 
 ```jsx
-import TranslationProvider from "@bigbinary/neetoui/TranslationProvider";
+import TranslationProvider from "@neetohq/neetoui/TranslationProvider";
 
 const App = () => (
   <TranslationProvider language="es">
@@ -47,7 +47,7 @@ const App = () => (
 
 If your React application uses `i18next` and `react-i18next` for
 internationalization, you can merge NeetoUI's resources from the
-`@bigbinary/neetoui/translations` path with the host application's resources to
+`@neetohq/neetoui/translations` path with the host application's resources to
 initialize `i18next`. This allows you to bypass the need for the
 `TranslationProvider` component. An example of this is shown below.
 
@@ -55,7 +55,7 @@ initialize `i18next`. This allows you to bypass the need for the
 import { initReactI18next } from "react-i18next";
 import i18n from "i18next";
 import { mergeDeepRight } from "ramda";
-import { resources as NeetoUIResources } from "@bigbinary/neetoui/translations";
+import { resources as NeetoUIResources } from "@neetohq/neetoui/translations";
 
 const HOST_RESOURCES = {
   en: {
@@ -75,5 +75,5 @@ i18n.use(initReactI18next).init({ resources });
 
 If your language is not in the supported list, feel free to create a locale
 package based on the
-[en](https://github.com/bigbinary/neeto-ui/blob/main/src/translations/en.json)
+[en](https://github.com/neetozone/neeto-ui/blob/main/src/translations/en.json)
 language pack and send us a pull request.

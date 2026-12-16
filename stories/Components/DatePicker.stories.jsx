@@ -9,7 +9,7 @@ import { disabledDateTime } from "./constants";
 import { DATE_PICKER_CODE, DATE_RANGE_PICKER_CODE } from "../constants";
 
 const description = `
-\`import { DatePicker } from "@bigbinary/neetoui";\`
+\`import { DatePicker } from "@neetohq/neetoui";\`
 
 \`DatePicker\` allows users to select a specific date from a calendar or input it
 manually.

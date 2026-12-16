@@ -5,7 +5,7 @@ import { Check, Message } from "neetoicons";
 import Textarea from "components/Textarea";
 
 const description = `
-\`import { Textarea } from "@bigbinary/neetoui";\`
+\`import { Textarea } from "@neetohq/neetoui";\`
 
 \`Textarea\` allows users to enter multiple lines of text. It is often used for
 longer messages or comments.

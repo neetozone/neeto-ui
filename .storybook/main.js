@@ -34,7 +34,7 @@ const config = {
           ...config.resolve.alias,
           ...rootResolve.alias,
           src: path.resolve(__dirname, "..", "src"),
-          "@bigbinary/neetoui": path.resolve(__dirname, "..", "src"),
+          "@neetohq/neetoui": path.resolve(__dirname, "..", "src"),
         },
         extensions: [
           ...(config.resolve.extensions || []),

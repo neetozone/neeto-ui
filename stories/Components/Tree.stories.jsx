@@ -14,7 +14,7 @@ import {
 import { handleOnDrop } from "./utils";
 
 const description = `
-\`import { Tree } from "@bigbinary/neetoui";\`
+\`import { Tree } from "@neetohq/neetoui";\`
 
 \`Tree\` is a graphical representation used to depict and interact with
 hierarchical relationships, such as directories, organizational structures, or

@@ -9,7 +9,7 @@ import Form from "formikcomponents/Form";
 import FormikInput from "formikcomponents/Input";
 
 const description = `
-\`import { Input } from "@bigbinary/neetoui";\`
+\`import { Input } from "@neetohq/neetoui";\`
 
 \`Input\` is a component for capturing user inputs, commonly utilized in forms,
 search bars, and other data entry scenarios.
@@ -288,7 +288,7 @@ FormikInputStory.parameters = {
   docs: {
     description: {
       story:
-        "`import { Input as FormikInput } from '@bigbinary/neetoui/formik';`",
+        "`import { Input as FormikInput } from '@neetohq/neetoui/formik';`",
     },
   },
 };

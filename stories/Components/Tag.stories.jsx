@@ -5,7 +5,7 @@ import { Favorite } from "neetoicons";
 import Tag from "components/Tag";
 
 const description = `
-\`import { Tag } from "@bigbinary/neetoui";\`
+\`import { Tag } from "@neetohq/neetoui";\`
 
 \`Tag\` allows users to categorize or identify content, items, or entities in a
 user interface.

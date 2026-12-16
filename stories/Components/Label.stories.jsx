@@ -6,7 +6,7 @@ import Label from "components/Label";
 import Tooltip from "components/Tooltip";
 
 const description = `
-\`import { Label } from "@bigbinary/neetoui";\`
+\`import { Label } from "@neetohq/neetoui";\`
 
 \`Label\` is a descriptive element in a user interface that provides information
 to identify and describe an associated form field, button, or component.

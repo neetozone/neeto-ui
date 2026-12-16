@@ -7,5 +7,7 @@ module.exports = {
     managers: path.resolve(__dirname, "./src/managers"),
     formikcomponents: path.resolve(__dirname, "./src/formik"),
     layouts: path.resolve(__dirname, "./src/layouts"),
+    neetoicons: "@neetohq/neeto-icons",
+    neetocist: "@neetohq/neeto-cist",
   },
 };

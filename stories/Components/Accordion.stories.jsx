@@ -3,7 +3,7 @@ import React from "react";
 import Accordion from "components/Accordion";
 
 const description = `
-\`import { Accordion } from "@bigbinary/neetoui";\`
+\`import { Accordion } from "@neetohq/neetoui";\`
 
 \`Accordion\` allows users to expand or collapse sections of content organized in
 a vertical stack to reveal or hide additional information.

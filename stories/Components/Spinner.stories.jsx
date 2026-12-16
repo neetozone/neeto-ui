@@ -3,7 +3,7 @@ import React from "react";
 import Spinner from "components/Spinner";
 
 const description = `
-\`import { Spinner } from "@bigbinary/neetoui";\`
+\`import { Spinner } from "@neetohq/neetoui";\`
 
 \`Spinner\` displays an animated graphic to indicate that a task is in progress or
 loading, providing feedback to the user about ongoing background activity.

@@ -5,4 +5,4 @@ template: |
   $CHANGES
 
 
-  **Full Changelog**: https://github.com/bigbinary/$REPOSITORY/compare/$PREVIOUS_TAG...v$RESOLVED_VERSION
+  **Full Changelog**: https://github.com/neetozone/$REPOSITORY/compare/$PREVIOUS_TAG...v$RESOLVED_VERSION

@@ -8,7 +8,7 @@ import Typography from "components/Typography";
 import { Radio as FormikRadio } from "formikcomponents";
 
 const description = `
-\`import { Radio } from "@bigbinary/neetoui";\`
+\`import { Radio } from "@neetohq/neetoui";\`
 
 \`Radio\` button allows users to select one option from a set of mutually
 exclusive choices.
@@ -142,7 +142,7 @@ FormikRadioStory.parameters = {
   docs: {
     description: {
       story:
-        "`import { Radio as FormikRadio } from '@bigbinary/neetoui/formik';`",
+        "`import { Radio as FormikRadio } from '@neetohq/neetoui/formik';`",
     },
   },
 };

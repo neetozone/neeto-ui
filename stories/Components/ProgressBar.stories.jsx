@@ -3,7 +3,7 @@ import React from "react";
 import ProgressBar from "components/ProgressBar";
 
 const description = `
-\`import { ProgressBar } from "@bigbinary/neetoui";\`
+\`import { ProgressBar } from "@neetohq/neetoui";\`
 
 \`ProgressBar\` allows users to visualize the progress of a task or a process.
 `;

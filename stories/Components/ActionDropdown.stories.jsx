@@ -5,7 +5,7 @@ import { Settings, Delete, MenuHorizontal } from "neetoicons";
 import ActionDropdown from "components/ActionDropdown";
 
 const description = `
-\`import { ActionDropdown } from "@bigbinary/neetoui";\`
+\`import { ActionDropdown } from "@neetohq/neetoui";\`
 
 \`ActionDropdown\` combines a dropdown menu with a button, allowing users to
 select an option from the dropdown and perform the corresponding action using

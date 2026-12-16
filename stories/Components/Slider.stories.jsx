@@ -3,7 +3,7 @@ import React from "react";
 import Slider from "components/Slider";
 
 const description = `
-\`import { Slider } from "@bigbinary/neetoui";\`
+\`import { Slider } from "@neetohq/neetoui";\`
 
 We use Ant Design's \`Slider\` component under the hood. For extra customization,
 refer [AntD Slider](https://ant.design/components/slider#api).

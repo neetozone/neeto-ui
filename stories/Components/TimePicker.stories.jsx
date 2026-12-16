@@ -8,7 +8,7 @@ import { dayjs } from "utils";
 import { disabledDateTime } from "./constants";
 
 const description = `
-\`import { TimePicker } from "@bigbinary/neetoui";\`
+\`import { TimePicker } from "@neetohq/neetoui";\`
 
 \`TimePicker\` is a user interface component that enables users to select a
 specific time.

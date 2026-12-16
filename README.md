@@ -1,4 +1,4 @@
-[![NPM](https://img.shields.io/npm/v/@bigbinary/neetoui.svg)](https://www.npmjs.com/package/@bigbinary/neetoui)
+[![NPM](https://img.shields.io/npm/v/@neetohq/neetoui.svg)](https://www.npmjs.com/package/@neetohq/neetoui)
 [![JavaScript Style Guide](https://img.shields.io/badge/code_style-standard-brightgreen.svg)](https://standardjs.com)
 
 **neetoUI** is the library that drives the experience in all
@@ -8,7 +8,7 @@
 ## Installation
 
 ```
-yarn add @bigbinary/neetoui
+yarn add @neetohq/neetoui
 ```
 
 This would install `neetoui` package inside your application. Starting `3.0.x`,
@@ -16,7 +16,7 @@ neetoUI stylesheet has been separated from the bundle. To get the styles
 working, please import the neetoUI stylesheet to your main `scss` entry point.
 
 ```scss
-@import "@bigbinary/neetoui";
+@import "@neetohq/neetoui";
 ```
 
 ## Dependencies
@@ -63,7 +63,7 @@ neetoUI exports all it’s component as named exports. You can individually impo
 necessary components in the following way:
 
 ```jsx
-import { Button, Tooltip } from "@bigbinary/neetoui";
+import { Button, Tooltip } from "@neetohq/neetoui";
 ```
 
 If you need access to an object that contains references to all the components
@@ -72,7 +72,7 @@ neetoUI.
 
 ```jsx
 import React from "react";
-import * as NeetoUI from "@bigbinary/neetoui";
+import * as NeetoUI from "@neetohq/neetoui";
 
 export default function index() {
   const Button = NeetoUI.Button;
@@ -96,7 +96,7 @@ neetoUI formik exports all its component as named exports. You can individually
 import necessary components in the following way:
 
 ```jsx
-import { Input } from "@bigbinary/neetoui/formik";
+import { Input } from "@neetohq/neetoui/formik";
 ```
 
 Available components in neetoUI formik:
@@ -115,7 +115,7 @@ Available components in neetoUI formik:
 - Slider
 
 You can refer the
-[formik folder](https://github.com/bigbinary/neeto-ui/tree/main/src/formik) to
+[formik folder](https://github.com/neetozone/neeto-ui/tree/main/src/formik) to
 check for latest Formik components.
 
 In order to use the neetoUI formik components, you need to wrap your form with
@@ -123,7 +123,7 @@ the `Form` component.
 
 ```jsx
 import * as Yup from "yup";
-import { Form } from "@bigbinary/neetoui/formik";
+import { Form } from "@neetohq/neetoui/formik";
 
 <Form
   formikProps={{
@@ -158,7 +158,7 @@ following syntax:
 
 ```jsx
 import * as Yup from "yup";
-import { Form } from "@bigbinary/neetoui/formik";
+import { Form } from "@neetohq/neetoui/formik";
 
 <Form
   formikProps={{
@@ -223,20 +223,12 @@ Note that nothing in the `stories` folder will be bundled with **neetoUI**.
 
 # Building and releasing.
 
-The `@bigbinary/neetoui` package gets published to NPM when we merge a PR with
+The `@neetohq/neetoui` package gets published to NPM when we merge a PR with
 `patch`, `minor` or `major` label to the `main` branch. The `patch` label is
 used for bug fixes, `minor` label is used for new features and `major` label is
-used for breaking changes. You can checkout the `Create and publish releases`
-workflow in GitHub Actions to get a live update.
-
-In case if you missed to add the label, you can manually publish the package.
-For that first you need to create a PR to update the version number in the
-`package.json` file and merge it to the `main` branch. After merging the PR, you
-need to create a
-[new github release](https://github.com/bigbinary/neeto-ui/releases/new) from
-main branch. Whenever a new release is created with a new version number, the
-github actions will automatically publish the built package to npm. You can
-checkout the `Publish to npm` workflow in GitHub Actions to get a live update.
+used for breaking changes. The `bump_version` NeetoCI workflow
+(`.neetoci/bump_version.yml`) bumps the version, publishes the package and
+raises a "Bump version" PR.
 
 Please note that before publishing the package, you need to verify the
 functionality in some of the neeto web-apps locally using `yalc` package
@@ -251,7 +243,7 @@ https://neeto-ui.neeto.com
 
 ## Other Libraries
 
-- [neetoIcons](https://github.com/bigbinary/neeto-icons): **NeetoIcons** is the
+- [neetoIcons](https://github.com/neetozone/neeto-icons): **NeetoIcons** is the
   official icons library from BigBinary.
 - [neetoEditor](https://github.com/bigbinary/neeto-editor-tiptap):
   **NeetoEditor** is a prose-mirror based rich-text editor used at BigBinary.

@@ -9,7 +9,7 @@ import Typography from "components/Typography";
 import { manager as OverlayManager } from "managers";
 
 const description = `
-\`import { Pane } from "@bigbinary/neetoui";\`
+\`import { Pane } from "@neetohq/neetoui";\`
 
 \`Pane\` temporarily covers a portion of the main content to provide
 context-specific interactions.

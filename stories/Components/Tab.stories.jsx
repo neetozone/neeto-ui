@@ -5,7 +5,7 @@ import { Favorite, Search, Close } from "neetoicons";
 import Tab from "components/Tab";
 
 const description = `
-\`import { Tab } from "@bigbinary/neetoui";\`
+\`import { Tab } from "@neetohq/neetoui";\`
 
 \`Tab\` is a navigational element used to switch between different sections or
 views within the same interface.
