@@ -46,6 +46,10 @@ ARG NPM_MIRROR_URL=""
 COPY <<'EOF' /usr/local/bin/neeto-yarn-install
 #!/bin/sh
 set -e
+if [ -f /run/secrets/app-env ]; then
+  NEETOHQ_NPM_TOKEN="$(sed -n "s/^export NEETOHQ_NPM_TOKEN='\\(.*\\)'$/\\1/p" /run/secrets/app-env)"
+  export NEETOHQ_NPM_TOKEN
+fi
 if [ "$(yarn --version | cut -d. -f1)" -ge 2 ]; then
   export YARN_ENABLE_GLOBAL_CACHE=true YARN_GLOBAL_FOLDER=/var/cache/neeto-yarn/berry
   if [ -n "$NPM_MIRROR_URL" ]; then
@@ -78,10 +82,12 @@ RUN chmod +x /usr/local/bin/neeto-yarn-install \
   && if node -e 'const s = require("./package.json")?.scripts ?? {}; const husky = /^\s*husky(\s+install)?\s*$/.test(s.prepare ?? ""); process.exit(["preinstall", "install", "postinstall"].some((k) => s[k]) || (s.prepare && !husky) ? 0 : 1)'; then \
        touch /tmp/neeto-install-after-source; fi
 RUN --mount=type=cache,id=neeto-yarn,target=/var/cache/neeto-yarn,sharing=shared \
+    --mount=type=secret,id=app-env \
     if [ ! -f /tmp/neeto-install-after-source ]; then neeto-yarn-install; fi
 
 COPY . .
 RUN --mount=type=cache,id=neeto-yarn,target=/var/cache/neeto-yarn,sharing=shared \
+    --mount=type=secret,id=app-env \
     if [ -f /tmp/neeto-install-after-source ]; then neeto-yarn-install; fi
 # The app's own build script, if it has one. Node reads package.json, so the
 # check doesn't depend on how the file is formatted.
