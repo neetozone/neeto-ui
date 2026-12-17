@@ -47,6 +47,7 @@ const DatePicker = forwardRef(
       dateFormat = "DD/MM/YYYY",
       timeFormat = "HH:mm:ss",
       placeholder,
+      disabled,
       onChange = noop,
       onOk = noop,
       picker = "date",
@@ -168,7 +169,7 @@ const DatePicker = forwardRef(
               "neeto-ui-date-input--small": size === "small",
               "neeto-ui-date-input--medium": size === "medium",
               "neeto-ui-date-input--large": size === "large",
-              "neeto-ui-date-input--disabled": otherProps.disabled,
+              "neeto-ui-date-input--disabled": disabled,
               "neeto-ui-date-input--naked": nakedInput,
               "neeto-ui-date-input--error": !!error,
             })}
@@ -181,6 +182,7 @@ const DatePicker = forwardRef(
             onKeyDown={handleOnKeyDown}
             onOpenChange={handleOnOpenChange}
             {...{
+              disabled,
               format,
               maxDate,
               minDate,

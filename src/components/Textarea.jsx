@@ -33,13 +33,16 @@ const Textarea = forwardRef(
       labelProps,
       onBlur,
       disableTrimOnBlur = false,
+      rows,
+      value: valueProp,
+      placeholder,
       ...otherProps
     },
     ref
   ) => {
     const [valueInternal, setValueInternal] = useState("");
 
-    const value = otherProps.value ?? valueInternal ?? "";
+    const value = valueProp ?? valueInternal ?? "";
 
     const id = useId(otherProps.id);
     const errorId = `error_${id}`;
@@ -124,7 +127,7 @@ const Textarea = forwardRef(
           <textarea
             data-testid={`${hyphenize(label)}-text-input`}
             ref={textareaRef}
-            rows={ROWS[size]}
+            rows={rows ?? ROWS[size]}
             {...{
               ...(describedByIds && { "aria-describedby": describedByIds }),
               "aria-invalid": !!error,
@@ -133,6 +136,7 @@ const Textarea = forwardRef(
               ...(isMaxLengthPresent && !unlimitedChars && { maxLength }),
               ...otherProps,
               onChange,
+              placeholder,
               value,
             }}
             onBlur={handleOnBlur}

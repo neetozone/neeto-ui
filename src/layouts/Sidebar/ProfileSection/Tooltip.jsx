@@ -1,7 +1,5 @@
 import React from "react";
 
-import classnames from "classnames";
-
 import Avatar from "components/Avatar";
 import Typography from "components/Typography";
 
@@ -13,12 +11,8 @@ const ProfileSectionTooltip = ({ profileInfo }) => {
 
   return (
     <div className="neeto-ui-flex neeto-ui-flex-col neeto-ui-profile-popup">
-      <div
-        className={classnames(
-          "neeto-ui-relative neeto-ui-flex neeto-ui-items-center neeto-ui-p-3"
-        )}
-      >
-        <div className="top-0 left-0">
+      <div className="neeto-ui-relative neeto-ui-flex neeto-ui-items-center neeto-ui-p-3">
+        <div className="left-0 top-0">
           <Avatar size="large" user={profileInfo} />
         </div>
         <div className="neeto-ui-flex neeto-ui-flex-col neeto-ui-flex-grow neeto-ui-min-w-0 neeto-ui-pl-3">

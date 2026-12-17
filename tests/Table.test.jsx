@@ -425,7 +425,7 @@ describe("Table", () => {
           rowSelection
           currentPageNumber={page}
           defaultPageSize={2}
-          handlePageChange={(page, _) => setPage(page)}
+          handlePageChange={page => setPage(page)}
           rowData={rowData.slice((page - 1) * PAGE_SIZE, page * PAGE_SIZE)}
           totalCount={rowData.length}
           bulkSelectAllRowsProps={{

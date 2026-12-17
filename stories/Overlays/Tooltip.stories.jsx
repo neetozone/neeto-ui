@@ -171,26 +171,24 @@ const TooltipOnText = args => (
 );
 TooltipOnText.storyName = "Tooltip on text";
 
-const TooltipOnCustomComponent = args => {
-  const CustomComponent = forwardRef(({ text }, ref) => (
-    <div
-      {...{ ref }}
-      className="neeto-ui-bg-black neeto-ui-text-white neeto-ui-rounded-md neeto-ui-shadow-lg cursor-pointer items-center justify-center p-10"
-    >
-      {text}
-    </div>
-  ));
+const CustomComponent = forwardRef(({ text }, ref) => (
+  <div
+    {...{ ref }}
+    className="neeto-ui-bg-black neeto-ui-text-white neeto-ui-rounded-md neeto-ui-shadow-lg cursor-pointer items-center justify-center p-10"
+  >
+    {text}
+  </div>
+));
 
-  CustomComponent.displayName = "CustomComponent";
+CustomComponent.displayName = "CustomComponent";
 
-  return (
-    <div className="flex items-center justify-center gap-x-6 p-10 ">
-      <Tooltip {...args} content="Tooltip" position="top">
-        <CustomComponent text="Custom component" />
-      </Tooltip>
-    </div>
-  );
-};
+const TooltipOnCustomComponent = args => (
+  <div className="flex items-center justify-center gap-x-6 p-10 ">
+    <Tooltip {...args} content="Tooltip" position="top">
+      <CustomComponent text="Custom component" />
+    </Tooltip>
+  </div>
+);
 TooltipOnCustomComponent.storyName = "Tooltip on custom component";
 
 const AutoHidingTooltip = args => {

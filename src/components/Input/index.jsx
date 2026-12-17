@@ -42,12 +42,13 @@ const Input = forwardRef(
       onBlur,
       disableTrimOnBlur = false,
       precision = -1,
+      id: idProp,
       ...otherProps
     },
     ref
   ) => {
     const [valueInternal, setValueInternal] = useState(otherProps.value);
-    const id = useId(otherProps.id);
+    const id = useId(idProp);
 
     const errorId = `error_${id}`;
     const helpTextId = `helpText_${id}`;

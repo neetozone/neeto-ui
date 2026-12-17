@@ -19,7 +19,7 @@ describe("ActionDropdown", () => {
   it("should call onClick on button click", async () => {
     const onClick = jest.fn();
     render(
-      <ActionDropdown label="ActionDropdown" onClick={onClick}>
+      <ActionDropdown {...{ onClick }} label="ActionDropdown">
         <li>Option 1</li>
         <li>Option 2</li>
       </ActionDropdown>
@@ -46,9 +46,7 @@ describe("ActionDropdown", () => {
       <ActionDropdown
         label="ActionDropdown"
         dropdownProps={{
-          buttonProps: {
-            "data-testid": "action-dropdown-dropdown",
-          },
+          buttonProps: { "data-testid": "action-dropdown-dropdown" },
         }}
       >
         <li>Option 1</li>

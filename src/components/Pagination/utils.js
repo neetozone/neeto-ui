@@ -8,13 +8,8 @@ const range = (start, end) => {
   return Array.from({ length }, (_, index) => index + start);
 };
 
-export const usePagination = ({
-  count,
-  pageSize,
-  siblingCount = 1,
-  pageNo,
-}) => {
-  const paginationRange = useMemo(() => {
+export const usePagination = ({ count, pageSize, siblingCount = 1, pageNo }) =>
+  useMemo(() => {
     const totalPageCount = Math.ceil(count / pageSize);
 
     // Pages count is determined as siblingCount + firstPage + lastPage + pageNo + 2*DOTS
@@ -65,6 +60,3 @@ export const usePagination = ({
 
     return undefined;
   }, [count, pageSize, siblingCount, pageNo]);
-
-  return paginationRange;
-};
