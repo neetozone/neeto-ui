@@ -6,6 +6,8 @@ export default defineConfig([
   {
     ignores: [
       "dist/**",
+      "**/*.d.ts",
+      "stories/assets/**",
       ".storybook/**",
       "babel.config.js",
       "rollup.config.js",

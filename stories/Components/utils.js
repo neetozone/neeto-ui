@@ -8,6 +8,8 @@ export const loop = (data, key, callback) => {
       loop(data[i].children, key, callback);
     }
   }
+
+  return undefined;
 };
 
 export const handleOnDrop = ({ info, treeData, setTreeData }) => {

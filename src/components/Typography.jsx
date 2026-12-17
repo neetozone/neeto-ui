@@ -108,7 +108,7 @@ const Typography = React.forwardRef(
 
     return (
       <Component
-        ref={ref}
+        {...{ ref }}
         className={classnames({
           "neeto-ui-typography": true,
           "neeto-ui-text-h1": style === STYLES.h1,

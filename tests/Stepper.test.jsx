@@ -14,13 +14,7 @@ const STEPS = [
 const ControlledStepper = () => {
   const [activeIndex, setActiveIndex] = useState(0);
 
-  return (
-    <Stepper
-      activeIndex={activeIndex}
-      setActiveIndex={setActiveIndex}
-      steps={STEPS}
-    />
-  );
+  return <Stepper {...{ activeIndex, setActiveIndex }} steps={STEPS} />;
 };
 
 const testActiveClass = id => {

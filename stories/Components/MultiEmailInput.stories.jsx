@@ -193,14 +193,14 @@ Error.args = {
   value: [{ label: "test", value: "test", valid: false }],
 };
 
-const Disabled = _args => <MultiEmailInput disabled />;
+const Disabled = () => <MultiEmailInput disabled />;
 
-const HelpText = _args => (
+const HelpText = () => (
   <MultiEmailInput helpText="This is the help text for this component." />
 );
 HelpText.storyName = "Help text";
 
-const Counter = _args => {
+const Counter = () => {
   const [emails, setEmails] = useState(EMAILS.slice(0, 3));
 
   return (
@@ -268,7 +268,7 @@ const AlwaysExpandedInput = args => {
 AlwaysExpandedInput.args = { value: EMAILS, isAlwaysExpanded: true };
 AlwaysExpandedInput.storyName = "Always expanded input";
 
-const FormikEmail = _args => {
+const FormikEmail = () => {
   const [emails, setEmails] = useState([]);
 
   const INITIAL_VALUES = { emails: [] };

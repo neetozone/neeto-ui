@@ -50,6 +50,10 @@ module.exports = () => ({
       __dirname,
       "node_modules/@neetohq/neeto-cist/index.cjs.js"
     ),
+    "^neetohotkeys$": path.resolve(
+      __dirname,
+      "node_modules/@neetohq/neeto-hotkeys/dist/index.cjs.js"
+    ),
     "^atoms/(.*)$": path.resolve(__dirname, "src/atoms", "$1"),
     "^components/(.*)$": path.resolve(__dirname, "src/components", "$1"),
     "^formikcomponents/(.*)$": path.resolve(__dirname, "src/formik", "$1"),
