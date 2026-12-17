@@ -2315,82 +2315,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@bigbinary/neeto-commons-frontend@npm:@neetohq/neeto-commons-frontend@10.0.1, @neetohq/neeto-commons-frontend@npm:10.0.1":
-  version: 10.0.1
-  resolution: "@neetohq/neeto-commons-frontend@npm:10.0.1"
-  dependencies:
-    "@eslint/compat": "npm:^2.1.1"
-    "@eslint/eslintrc": "npm:^3.3.1"
-    history: "npm:4.10.1"
-    react-router: "npm:7.18.7"
-  peerDependencies:
-    "@faker-js/faker": 10.6.0
-    "@honeybadger-io/js": 6.17.4
-    "@honeybadger-io/react": 6.1.42
-    "@neetohq/babel-preset-neeto": 10.0.0
-    "@neetohq/eslint-plugin-neeto": 10.0.0
-    "@neetohq/neeto-atoms": ^10.0.0
-    "@neetohq/neeto-cist": ^10.0.0
-    "@neetohq/neeto-commons-frontend": ^10.0.0
-    "@neetohq/neeto-editor-frontend": ^10.0.0
-    "@neetohq/neeto-hotkeys": ^10.0.0
-    "@neetohq/neeto-icons": ^10.0.0
-    "@neetohq/neeto-molecules": ^10.0.0
-    "@neetohq/neeto-time-zones": ^10.0.0
-    "@neetohq/neetoui": ^10.0.0
-    "@rails/actioncable": 7.2.100 || ^8.1.401
-    "@rolldown/plugin-babel": ^0.3.1
-    "@svgr/rollup": 8.1.0
-    "@tailwindcss/container-queries": ^0.1.1
-    "@tailwindcss/postcss": ^4.1.18
-    "@tanstack/react-query": 5.59.20
-    "@tanstack/react-query-devtools": 5.59.20
-    "@tippyjs/react": 4.2.6
-    "@vitejs/plugin-react": ^6.3.0
-    antd: 5.22.1
-    autoprefixer: 10.4.20
-    avvvatars-react: 0.4.2
-    axios: 1.22.0
-    dayjs: 1.11.13
-    dompurify: ^3.2.4
-    dotenv-webpack: ^8.0.1
-    enhanced-resolve: ^5.18.1
-    esbuild: 0.28.2
-    esbuild-plugin-svgr: ^3.1.0
-    esbuild-rails: ^1.0.7
-    esbuild-sass-plugin: ^3.3.1
-    formik: 2.4.6
-    framer-motion: ^11.11.11 || ^12.0.0
-    husky: 7.0.4
-    i18next: ^22.5.1 || ^26.0.0
-    js-logger: 1.6.1
-    linkify-react: 4.3.2
-    linkifyjs: 4.3.2
-    qs: 6.16.1
-    ramda: 0.29.1
-    react: ^18.3.1 || ^19.0.0
-    react-colorful: 5.6.1
-    react-dom: ^18.3.1 || ^19.0.0
-    react-drag-listview: 2.0.0
-    react-i18next: ^12.3.1 || ^17.0.0
-    react-resizable: 3.0.5 || ^4.0.2
-    react-toastify: ^8.0.2 || ^11.0.0
-    sass: ^1.62.0
-    shakapacker: ^6.5.5
-    tailwindcss: 4.1.11
-    ua-parser-js: ^2.0.10
-    uuid: 14.0.3
-    vite: ^8.1.7
-    webpack: ^5.75.0
-    yup: ^1.0.0
-    zustand: ^4.4.2 || ^5.0.0
-  bin:
-    dead-code-eliminator: configs/scripts/dead-code-eliminator/index.js
-    remove-unused-translation-keys: configs/scripts/remove-unused-translation-keys/index.js
-  checksum: 10c0/9c0f5fed4bbc746374b5aaa1fea15e4f07fa6a5416d00d30309ac0a4b1e7a2d208242caf9abf6276475c3af3d538df7ba2bce67c9c746341f27ae4364ec48ef0
-  languageName: node
-  linkType: hard
-
 "@cacheable/memory@npm:^2.2.0":
   version: 2.2.0
   resolution: "@cacheable/memory@npm:2.2.0"
@@ -3650,16 +3574,16 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@neetohq/eslint-plugin-neeto@npm:10.0.0":
-  version: 10.0.0
-  resolution: "@neetohq/eslint-plugin-neeto@npm:10.0.0"
+"@neetohq/eslint-plugin-neeto@npm:10.0.2":
+  version: 10.0.2
+  resolution: "@neetohq/eslint-plugin-neeto@npm:10.0.2"
   peerDependencies:
-    "@bigbinary/neeto-commons-frontend": 4.13.38
     "@neetohq/neeto-cist": ^10.0.0
+    "@neetohq/neeto-commons-frontend": ^10.0.0
     eslint: ^9.25.1 || ^10.0.0
     i18next: 26.3.4
     ramda: 0.29.0
-  checksum: 10c0/a17fdd40b5d00ae06d1001fa639a4f3555fffff29407977cccc412054b1ae29f46ab81d826148de611ff4b59809f42ae13ed1d713b372e87add88a2618511542
+  checksum: 10c0/8027ed044bc3e276d25bedddb6e3e4feb5ce73336acc9827ba641b94f3e2e4c13f28ceedc2549f047c217166574f6edf7538217d6118868e42190979c33bd4e1
   languageName: node
   linkType: hard
 
@@ -3672,6 +3596,82 @@ __metadata:
     dead-code-eliminator: configs/scripts/dead-code-eliminator/index.js
     remove-unused-translation-keys: configs/scripts/remove-unused-translation-keys/index.js
   checksum: 10c0/2e4bdabae083e6744f0c88fdfcee4c41dab3e6a2cb15c4537c3f0b9255c828ee617251236044b60b47f25f6bf21235c22b938fa9c346a0ccd51afd8f0e368488
+  languageName: node
+  linkType: hard
+
+"@neetohq/neeto-commons-frontend@npm:10.0.1":
+  version: 10.0.1
+  resolution: "@neetohq/neeto-commons-frontend@npm:10.0.1"
+  dependencies:
+    "@eslint/compat": "npm:^2.1.1"
+    "@eslint/eslintrc": "npm:^3.3.1"
+    history: "npm:4.10.1"
+    react-router: "npm:7.18.7"
+  peerDependencies:
+    "@faker-js/faker": 10.6.0
+    "@honeybadger-io/js": 6.17.4
+    "@honeybadger-io/react": 6.1.42
+    "@neetohq/babel-preset-neeto": 10.0.0
+    "@neetohq/eslint-plugin-neeto": 10.0.0
+    "@neetohq/neeto-atoms": ^10.0.0
+    "@neetohq/neeto-cist": ^10.0.0
+    "@neetohq/neeto-commons-frontend": ^10.0.0
+    "@neetohq/neeto-editor-frontend": ^10.0.0
+    "@neetohq/neeto-hotkeys": ^10.0.0
+    "@neetohq/neeto-icons": ^10.0.0
+    "@neetohq/neeto-molecules": ^10.0.0
+    "@neetohq/neeto-time-zones": ^10.0.0
+    "@neetohq/neetoui": ^10.0.0
+    "@rails/actioncable": 7.2.100 || ^8.1.401
+    "@rolldown/plugin-babel": ^0.3.1
+    "@svgr/rollup": 8.1.0
+    "@tailwindcss/container-queries": ^0.1.1
+    "@tailwindcss/postcss": ^4.1.18
+    "@tanstack/react-query": 5.59.20
+    "@tanstack/react-query-devtools": 5.59.20
+    "@tippyjs/react": 4.2.6
+    "@vitejs/plugin-react": ^6.3.0
+    antd: 5.22.1
+    autoprefixer: 10.4.20
+    avvvatars-react: 0.4.2
+    axios: 1.22.0
+    dayjs: 1.11.13
+    dompurify: ^3.2.4
+    dotenv-webpack: ^8.0.1
+    enhanced-resolve: ^5.18.1
+    esbuild: 0.28.2
+    esbuild-plugin-svgr: ^3.1.0
+    esbuild-rails: ^1.0.7
+    esbuild-sass-plugin: ^3.3.1
+    formik: 2.4.6
+    framer-motion: ^11.11.11 || ^12.0.0
+    husky: 7.0.4
+    i18next: ^22.5.1 || ^26.0.0
+    js-logger: 1.6.1
+    linkify-react: 4.3.2
+    linkifyjs: 4.3.2
+    qs: 6.16.1
+    ramda: 0.29.1
+    react: ^18.3.1 || ^19.0.0
+    react-colorful: 5.6.1
+    react-dom: ^18.3.1 || ^19.0.0
+    react-drag-listview: 2.0.0
+    react-i18next: ^12.3.1 || ^17.0.0
+    react-resizable: 3.0.5 || ^4.0.2
+    react-toastify: ^8.0.2 || ^11.0.0
+    sass: ^1.62.0
+    shakapacker: ^6.5.5
+    tailwindcss: 4.1.11
+    ua-parser-js: ^2.0.10
+    uuid: 14.0.3
+    vite: ^8.1.7
+    webpack: ^5.75.0
+    yup: ^1.0.0
+    zustand: ^4.4.2 || ^5.0.0
+  bin:
+    dead-code-eliminator: configs/scripts/dead-code-eliminator/index.js
+    remove-unused-translation-keys: configs/scripts/remove-unused-translation-keys/index.js
+  checksum: 10c0/9c0f5fed4bbc746374b5aaa1fea15e4f07fa6a5416d00d30309ac0a4b1e7a2d208242caf9abf6276475c3af3d538df7ba2bce67c9c746341f27ae4364ec48ef0
   languageName: node
   linkType: hard
 
@@ -3742,7 +3742,7 @@ __metadata:
     "@eslint/eslintrc": "npm:^3.3.7"
     "@eslint/js": "npm:^10.0.1"
     "@neetohq/babel-preset-neeto": "npm:10.0.0"
-    "@neetohq/eslint-plugin-neeto": "npm:10.0.0"
+    "@neetohq/eslint-plugin-neeto": "npm:10.0.2"
     "@neetohq/neeto-cist": "npm:10.0.0"
     "@neetohq/neeto-commons-frontend": "npm:10.0.1"
     "@neetohq/neeto-datepicker": "npm:10.0.0"
