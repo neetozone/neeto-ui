@@ -38,7 +38,7 @@ const ActionItem = ({ isActive = false, icon: Icon, label, ...rest }) => (
   </MenuItem.Button>
 );
 
-// eslint-disable-next-line @bigbinary/neeto/no-dumb-components-with-use-translation
+// eslint-disable-next-line @neetohq/neeto/no-dumb-components-with-use-translation
 const HeaderCellMenu = ({
   onSort,
   column = {},

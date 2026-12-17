@@ -1,4 +1,4 @@
-// eslint-disable-next-line @bigbinary/neeto/use-dayjs-from-neeto-commons-fronted
+// eslint-disable-next-line @neetohq/neeto/use-dayjs-from-neeto-commons-fronted
 import pureDayjs from "dayjs";
 import localeData from "dayjs/plugin/localeData";
 import utc from "dayjs/plugin/utc";

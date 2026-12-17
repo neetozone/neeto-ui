@@ -1,4 +1,4 @@
-/* eslint-disable @bigbinary/neeto/no-local-storage */
+/* eslint-disable @neetohq/neeto/no-local-storage */
 
 import { useState } from "react";
 
