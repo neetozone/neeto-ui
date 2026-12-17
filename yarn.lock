@@ -2315,6 +2315,82 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@bigbinary/neeto-commons-frontend@npm:@neetohq/neeto-commons-frontend@10.0.1, @neetohq/neeto-commons-frontend@npm:10.0.1":
+  version: 10.0.1
+  resolution: "@neetohq/neeto-commons-frontend@npm:10.0.1"
+  dependencies:
+    "@eslint/compat": "npm:^2.1.1"
+    "@eslint/eslintrc": "npm:^3.3.1"
+    history: "npm:4.10.1"
+    react-router: "npm:7.18.7"
+  peerDependencies:
+    "@faker-js/faker": 10.6.0
+    "@honeybadger-io/js": 6.17.4
+    "@honeybadger-io/react": 6.1.42
+    "@neetohq/babel-preset-neeto": 10.0.0
+    "@neetohq/eslint-plugin-neeto": 10.0.0
+    "@neetohq/neeto-atoms": ^10.0.0
+    "@neetohq/neeto-cist": ^10.0.0
+    "@neetohq/neeto-commons-frontend": ^10.0.0
+    "@neetohq/neeto-editor-frontend": ^10.0.0
+    "@neetohq/neeto-hotkeys": ^10.0.0
+    "@neetohq/neeto-icons": ^10.0.0
+    "@neetohq/neeto-molecules": ^10.0.0
+    "@neetohq/neeto-time-zones": ^10.0.0
+    "@neetohq/neetoui": ^10.0.0
+    "@rails/actioncable": 7.2.100 || ^8.1.401
+    "@rolldown/plugin-babel": ^0.3.1
+    "@svgr/rollup": 8.1.0
+    "@tailwindcss/container-queries": ^0.1.1
+    "@tailwindcss/postcss": ^4.1.18
+    "@tanstack/react-query": 5.59.20
+    "@tanstack/react-query-devtools": 5.59.20
+    "@tippyjs/react": 4.2.6
+    "@vitejs/plugin-react": ^6.3.0
+    antd: 5.22.1
+    autoprefixer: 10.4.20
+    avvvatars-react: 0.4.2
+    axios: 1.22.0
+    dayjs: 1.11.13
+    dompurify: ^3.2.4
+    dotenv-webpack: ^8.0.1
+    enhanced-resolve: ^5.18.1
+    esbuild: 0.28.2
+    esbuild-plugin-svgr: ^3.1.0
+    esbuild-rails: ^1.0.7
+    esbuild-sass-plugin: ^3.3.1
+    formik: 2.4.6
+    framer-motion: ^11.11.11 || ^12.0.0
+    husky: 7.0.4
+    i18next: ^22.5.1 || ^26.0.0
+    js-logger: 1.6.1
+    linkify-react: 4.3.2
+    linkifyjs: 4.3.2
+    qs: 6.16.1
+    ramda: 0.29.1
+    react: ^18.3.1 || ^19.0.0
+    react-colorful: 5.6.1
+    react-dom: ^18.3.1 || ^19.0.0
+    react-drag-listview: 2.0.0
+    react-i18next: ^12.3.1 || ^17.0.0
+    react-resizable: 3.0.5 || ^4.0.2
+    react-toastify: ^8.0.2 || ^11.0.0
+    sass: ^1.62.0
+    shakapacker: ^6.5.5
+    tailwindcss: 4.1.11
+    ua-parser-js: ^2.0.10
+    uuid: 14.0.3
+    vite: ^8.1.7
+    webpack: ^5.75.0
+    yup: ^1.0.0
+    zustand: ^4.4.2 || ^5.0.0
+  bin:
+    dead-code-eliminator: configs/scripts/dead-code-eliminator/index.js
+    remove-unused-translation-keys: configs/scripts/remove-unused-translation-keys/index.js
+  checksum: 10c0/9c0f5fed4bbc746374b5aaa1fea15e4f07fa6a5416d00d30309ac0a4b1e7a2d208242caf9abf6276475c3af3d538df7ba2bce67c9c746341f27ae4364ec48ef0
+  languageName: node
+  linkType: hard
+
 "@cacheable/memory@npm:^2.2.0":
   version: 2.2.0
   resolution: "@cacheable/memory@npm:2.2.0"
@@ -3599,94 +3675,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@neetohq/neeto-cist@npm:@bigbinary/neeto-cist@^1.0.4":
-  version: 1.0.17
-  resolution: "@bigbinary/neeto-cist@npm:1.0.17"
-  peerDependencies:
-    ramda: ^0.29.0
-  bin:
-    dead-code-eliminator: configs/scripts/dead-code-eliminator/index.js
-    remove-unused-translation-keys: configs/scripts/remove-unused-translation-keys/index.js
-  checksum: 10c0/ef0d302d835f034d86e93e8ecf11b19fec26188ef8719aa58ddff860599377ff20bf507ad1959c2f46227df5fdc59b3e5a549e8fde45be90692b91c6221085f3
-  languageName: node
-  linkType: hard
-
-"@neetohq/neeto-commons-frontend@npm:10.0.1":
-  version: 10.0.1
-  resolution: "@neetohq/neeto-commons-frontend@npm:10.0.1"
-  dependencies:
-    "@eslint/compat": "npm:^2.1.1"
-    "@eslint/eslintrc": "npm:^3.3.1"
-    history: "npm:4.10.1"
-    react-router: "npm:7.18.7"
-  peerDependencies:
-    "@faker-js/faker": 10.6.0
-    "@honeybadger-io/js": 6.17.4
-    "@honeybadger-io/react": 6.1.42
-    "@neetohq/babel-preset-neeto": 10.0.0
-    "@neetohq/eslint-plugin-neeto": 10.0.0
-    "@neetohq/neeto-atoms": ^10.0.0
-    "@neetohq/neeto-cist": ^10.0.0
-    "@neetohq/neeto-commons-frontend": ^10.0.0
-    "@neetohq/neeto-editor-frontend": ^10.0.0
-    "@neetohq/neeto-hotkeys": ^10.0.0
-    "@neetohq/neeto-icons": ^10.0.0
-    "@neetohq/neeto-molecules": ^10.0.0
-    "@neetohq/neeto-time-zones": ^10.0.0
-    "@neetohq/neetoui": ^10.0.0
-    "@rails/actioncable": 7.2.100 || ^8.1.401
-    "@rolldown/plugin-babel": ^0.3.1
-    "@svgr/rollup": 8.1.0
-    "@tailwindcss/container-queries": ^0.1.1
-    "@tailwindcss/postcss": ^4.1.18
-    "@tanstack/react-query": 5.59.20
-    "@tanstack/react-query-devtools": 5.59.20
-    "@tippyjs/react": 4.2.6
-    "@vitejs/plugin-react": ^6.3.0
-    antd: 5.22.1
-    autoprefixer: 10.4.20
-    avvvatars-react: 0.4.2
-    axios: 1.22.0
-    dayjs: 1.11.13
-    dompurify: ^3.2.4
-    dotenv-webpack: ^8.0.1
-    enhanced-resolve: ^5.18.1
-    esbuild: 0.28.2
-    esbuild-plugin-svgr: ^3.1.0
-    esbuild-rails: ^1.0.7
-    esbuild-sass-plugin: ^3.3.1
-    formik: 2.4.6
-    framer-motion: ^11.11.11 || ^12.0.0
-    husky: 7.0.4
-    i18next: ^22.5.1 || ^26.0.0
-    js-logger: 1.6.1
-    linkify-react: 4.3.2
-    linkifyjs: 4.3.2
-    qs: 6.16.1
-    ramda: 0.29.1
-    react: ^18.3.1 || ^19.0.0
-    react-colorful: 5.6.1
-    react-dom: ^18.3.1 || ^19.0.0
-    react-drag-listview: 2.0.0
-    react-i18next: ^12.3.1 || ^17.0.0
-    react-resizable: 3.0.5 || ^4.0.2
-    react-toastify: ^8.0.2 || ^11.0.0
-    sass: ^1.62.0
-    shakapacker: ^6.5.5
-    tailwindcss: 4.1.11
-    ua-parser-js: ^2.0.10
-    uuid: 14.0.3
-    vite: ^8.1.7
-    webpack: ^5.75.0
-    yup: ^1.0.0
-    zustand: ^4.4.2 || ^5.0.0
-  bin:
-    dead-code-eliminator: configs/scripts/dead-code-eliminator/index.js
-    remove-unused-translation-keys: configs/scripts/remove-unused-translation-keys/index.js
-  checksum: 10c0/9c0f5fed4bbc746374b5aaa1fea15e4f07fa6a5416d00d30309ac0a4b1e7a2d208242caf9abf6276475c3af3d538df7ba2bce67c9c746341f27ae4364ec48ef0
-  languageName: node
-  linkType: hard
-
 "@neetohq/neeto-datepicker@npm:10.0.0":
   version: 10.0.0
   resolution: "@neetohq/neeto-datepicker@npm:10.0.0"
@@ -3788,6 +3776,7 @@ __metadata:
     babel-plugin-istanbul: "npm:^6.1.1"
     babel-plugin-js-logger: "npm:1.0.17"
     babel-plugin-macros: "npm:3.1.0"
+    babel-plugin-module-resolver: "npm:^5.0.3"
     babel-plugin-preval: "npm:^5.1.0"
     babel-plugin-transform-imports: "npm:^2.0.0"
     babel-plugin-transform-react-remove-prop-types: "npm:0.4.24"
@@ -6383,6 +6372,19 @@ __metadata:
     cosmiconfig: "npm:^7.0.0"
     resolve: "npm:^1.19.0"
   checksum: 10c0/c6dfb15de96f67871d95bd2e8c58b0c81edc08b9b087dc16755e7157f357dc1090a8dc60ebab955e92587a9101f02eba07e730adc253a1e4cf593ca3ebd3839c
+  languageName: node
+  linkType: hard
+
+"babel-plugin-module-resolver@npm:^5.0.3":
+  version: 5.0.3
+  resolution: "babel-plugin-module-resolver@npm:5.0.3"
+  dependencies:
+    find-babel-config: "npm:^2.1.1"
+    glob: "npm:^9.3.3"
+    pkg-up: "npm:^3.1.0"
+    reselect: "npm:^4.1.7"
+    resolve: "npm:^1.22.8"
+  checksum: 10c0/aa8940ae1eaa7dadbf63b12387ed63ab34a19bf6614ac76e16e4d44af80ae36c4741d307a91f864320c0ad33037b34466854bb9d8de6c1e73936b1af1b6d36a6
   languageName: node
   linkType: hard
 
@@ -9436,6 +9438,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"find-babel-config@npm:^2.1.1":
+  version: 2.1.2
+  resolution: "find-babel-config@npm:2.1.2"
+  dependencies:
+    json5: "npm:^2.2.3"
+  checksum: 10c0/c9151b23d636378eae11aa761b0af41d5f67d5479e3ebfca7b0ec7feef91723f14242d243342783b89e6c51fc5b4120086eacf5d8a1a335cf7bae4b0ac89f493
+  languageName: node
+  linkType: hard
+
 "find-cache-dir@npm:^3.3.1":
   version: 3.3.2
   resolution: "find-cache-dir@npm:3.3.2"
@@ -9451,6 +9462,15 @@ __metadata:
   version: 1.1.0
   resolution: "find-root@npm:1.1.0"
   checksum: 10c0/1abc7f3bf2f8d78ff26d9e00ce9d0f7b32e5ff6d1da2857bcdf4746134c422282b091c672cde0572cac3840713487e0a7a636af9aa1b74cb11894b447a521efa
+  languageName: node
+  linkType: hard
+
+"find-up@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "find-up@npm:3.0.0"
+  dependencies:
+    locate-path: "npm:^3.0.0"
+  checksum: 10c0/2c2e7d0a26db858e2f624f39038c74739e38306dee42b45f404f770db357947be9d0d587f1cac72d20c114deb38aa57316e879eb0a78b17b46da7dab0a3bd6e3
   languageName: node
   linkType: hard
 
@@ -9847,6 +9867,18 @@ __metadata:
     once: "npm:^1.3.0"
     path-is-absolute: "npm:^1.0.0"
   checksum: 10c0/65676153e2b0c9095100fe7f25a778bf45608eeb32c6048cf307f579649bcc30353277b3b898a3792602c65764e5baa4f643714dfbdfd64ea271d210c7a425fe
+  languageName: node
+  linkType: hard
+
+"glob@npm:^9.3.3":
+  version: 9.3.5
+  resolution: "glob@npm:9.3.5"
+  dependencies:
+    fs.realpath: "npm:^1.0.0"
+    minimatch: "npm:^8.0.2"
+    minipass: "npm:^4.2.4"
+    path-scurry: "npm:^1.6.1"
+  checksum: 10c0/2f6c2b9ee019ee21dc258ae97a88719614591e4c979cb4580b1b9df6f0f778a3cb38b4bdaf18dfa584637ea10f89a3c5f2533a5e449cf8741514ad18b0951f2e
   languageName: node
   linkType: hard
 
@@ -11832,6 +11864,16 @@ __metadata:
   languageName: node
   linkType: hard
 
+"locate-path@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "locate-path@npm:3.0.0"
+  dependencies:
+    p-locate: "npm:^3.0.0"
+    path-exists: "npm:^3.0.0"
+  checksum: 10c0/3db394b7829a7fe2f4fbdd25d3c4689b85f003c318c5da4052c7e56eed697da8f1bce5294f685c69ff76e32cba7a33629d94396976f6d05fb7f4c755c5e2ae8b
+  languageName: node
+  linkType: hard
+
 "locate-path@npm:^5.0.0":
   version: 5.0.0
   resolution: "locate-path@npm:5.0.0"
@@ -12200,6 +12242,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"minimatch@npm:^8.0.2":
+  version: 8.0.7
+  resolution: "minimatch@npm:8.0.7"
+  dependencies:
+    brace-expansion: "npm:^2.0.1"
+  checksum: 10c0/46d9dee24174f8a9eadec97ba36cba2e63f1fff8b36324e1825229bd9307ffee7ffd2f5a2749b29ba796eda877cd9c1687f9d1b399a10b290346561f2a8145f8
+  languageName: node
+  linkType: hard
+
 "minimatch@npm:^9.0.4":
   version: 9.0.5
   resolution: "minimatch@npm:9.0.5"
@@ -12273,6 +12324,13 @@ __metadata:
   dependencies:
     yallist: "npm:^4.0.0"
   checksum: 10c0/a114746943afa1dbbca8249e706d1d38b85ed1298b530f5808ce51f8e9e941962e2a5ad2e00eae7dd21d8a4aae6586a66d4216d1a259385e9d0358f0c1eba16c
+  languageName: node
+  linkType: hard
+
+"minipass@npm:^4.2.4":
+  version: 4.2.8
+  resolution: "minipass@npm:4.2.8"
+  checksum: 10c0/4ea76b030d97079f4429d6e8a8affd90baf1b6a1898977c8ccce4701c5a2ba2792e033abc6709373f25c2c4d4d95440d9d5e9464b46b7b76ca44d2ce26d939ce
   languageName: node
   linkType: hard
 
@@ -12737,7 +12795,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"p-limit@npm:^2.2.0":
+"p-limit@npm:^2.0.0, p-limit@npm:^2.2.0":
   version: 2.3.0
   resolution: "p-limit@npm:2.3.0"
   dependencies:
@@ -12761,6 +12819,15 @@ __metadata:
   dependencies:
     yocto-queue: "npm:^1.0.0"
   checksum: 10c0/a56af34a77f8df2ff61ddfb29431044557fcbcb7642d5a3233143ebba805fc7306ac1d448de724352861cb99de934bc9ab74f0d16fe6a5460bdbdf938de875ad
+  languageName: node
+  linkType: hard
+
+"p-locate@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "p-locate@npm:3.0.0"
+  dependencies:
+    p-limit: "npm:^2.0.0"
+  checksum: 10c0/7b7f06f718f19e989ce6280ed4396fb3c34dabdee0df948376483032f9d5ec22fdf7077ec942143a75827bb85b11da72016497fc10dac1106c837ed593969ee8
   languageName: node
   linkType: hard
 
@@ -12907,6 +12974,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"path-exists@npm:^3.0.0":
+  version: 3.0.0
+  resolution: "path-exists@npm:3.0.0"
+  checksum: 10c0/17d6a5664bc0a11d48e2b2127d28a0e58822c6740bde30403f08013da599182289c56518bec89407e3f31d3c2b6b296a4220bc3f867f0911fee6952208b04167
+  languageName: node
+  linkType: hard
+
 "path-exists@npm:^4.0.0":
   version: 4.0.0
   resolution: "path-exists@npm:4.0.0"
@@ -12942,7 +13016,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-scurry@npm:^1.11.1":
+"path-scurry@npm:^1.11.1, path-scurry@npm:^1.6.1":
   version: 1.11.1
   resolution: "path-scurry@npm:1.11.1"
   dependencies:
@@ -13035,6 +13109,15 @@ __metadata:
   dependencies:
     find-up: "npm:^4.0.0"
   checksum: 10c0/c56bda7769e04907a88423feb320babaed0711af8c436ce3e56763ab1021ba107c7b0cafb11cde7529f669cfc22bffcaebffb573645cbd63842ea9fb17cd7728
+  languageName: node
+  linkType: hard
+
+"pkg-up@npm:^3.1.0":
+  version: 3.1.0
+  resolution: "pkg-up@npm:3.1.0"
+  dependencies:
+    find-up: "npm:^3.0.0"
+  checksum: 10c0/ecb60e1f8e1f611c0bdf1a0b6a474d6dfb51185567dc6f29cdef37c8d480ecba5362e006606bb290519bbb6f49526c403fabea93c3090c20368d98bb90c999ab
   languageName: node
   linkType: hard
 
@@ -15450,6 +15533,13 @@ __metadata:
   version: 1.1.0
   resolution: "requireindex@npm:1.1.0"
   checksum: 10c0/4d57e7c6d160c4d043a233a6a95a22c792ada72ff378c5ebd415be505b328f3c719f9188dd100f8fcaa8af513a85f39eee0a5047838d715e22e79544a3b7d002
+  languageName: node
+  linkType: hard
+
+"reselect@npm:^4.1.7":
+  version: 4.1.8
+  resolution: "reselect@npm:4.1.8"
+  checksum: 10c0/06a305a504affcbb67dd0561ddc8306b35796199c7e15b38934c80606938a021eadcf68cfd58e7bb5e17786601c37602a3362a4665c7bf0a96c1041ceee9d0b7
   languageName: node
   linkType: hard
 
