@@ -1,4 +1,4 @@
-/* eslint-disable @bigbinary/neeto/file-name-and-export-name-standards */
+/* eslint-disable @neetohq/neeto/file-name-and-export-name-standards */
 /* eslint-disable import/extensions */
 
 import i18n from "i18next";

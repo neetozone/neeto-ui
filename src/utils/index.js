@@ -271,7 +271,7 @@ export const getLocale = (i18n, t, translationKey) => {
 
 export const setToLocalStorage = (key, value) => {
   try {
-    // eslint-disable-next-line @bigbinary/neeto/no-local-storage
+    // eslint-disable-next-line @neetohq/neeto/no-local-storage
     localStorage.setItem(key, JSON.stringify(value));
   } catch {
     // localStorage access can fail due to private browsing mode or storage restrictions
@@ -280,7 +280,7 @@ export const setToLocalStorage = (key, value) => {
 
 export const removeFromLocalStorage = key => {
   try {
-    // eslint-disable-next-line @bigbinary/neeto/no-local-storage
+    // eslint-disable-next-line @neetohq/neeto/no-local-storage
     localStorage.removeItem(key);
   } catch {
     // localStorage access can fail due to private browsing mode or storage restrictions
@@ -289,7 +289,7 @@ export const removeFromLocalStorage = key => {
 
 export const getFromLocalStorage = (key, defaultValue) => {
   try {
-    // eslint-disable-next-line @bigbinary/neeto/no-local-storage
+    // eslint-disable-next-line @neetohq/neeto/no-local-storage
     const storedValue = localStorage.getItem(key);
 
     return storedValue ? JSON.parse(storedValue) : defaultValue;

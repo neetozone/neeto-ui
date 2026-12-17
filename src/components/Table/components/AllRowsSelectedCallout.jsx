@@ -8,7 +8,7 @@ import Button from "../../Button";
 import Callout from "../../Callout";
 import Typography from "../../Typography";
 
-// eslint-disable-next-line @bigbinary/neeto/no-dumb-components-with-use-translation
+// eslint-disable-next-line @neetohq/neeto/no-dumb-components-with-use-translation
 const AllRowsSelectedCallout = ({
   calloutProps,
   onClearSelection,

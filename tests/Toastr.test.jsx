@@ -413,7 +413,7 @@ describe("Toastr", () => {
 
   it("should retain neeto-ui-toastr class on thumbs-up Success Toastr", async () => {
     const button = renderToastrButton("Success", () =>
-      // eslint-disable-next-line @bigbinary/neeto/use-show-thumbs-up-toastr
+      // eslint-disable-next-line @neetohq/neeto/use-show-thumbs-up-toastr
       Toastr.success("", { icon: "👍", className: "w-20" })
     );
     await userEvent.click(button);

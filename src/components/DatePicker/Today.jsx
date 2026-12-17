@@ -1,4 +1,4 @@
-/* eslint-disable @bigbinary/neeto/no-dumb-components-with-use-translation */
+/* eslint-disable @neetohq/neeto/no-dumb-components-with-use-translation */
 import React from "react";
 
 import { useTranslation } from "react-i18next";
