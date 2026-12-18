@@ -3859,7 +3859,7 @@ __metadata:
     yup: "npm:1.7.1"
     zustand: "npm:4.3.2"
   peerDependencies:
-    "@babel/runtime": 7.19.0
+    "@babel/runtime": ^7.19.0 || ^8.0.0
     "@neetohq/neeto-cist": "*"
     "@neetohq/neeto-commons-frontend": ^10.0.0
     "@neetohq/neeto-datepicker": "*"
