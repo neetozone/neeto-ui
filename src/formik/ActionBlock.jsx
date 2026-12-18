@@ -1,4 +1,4 @@
-/* eslint-disable @bigbinary/neeto/file-name-and-export-name-standards */
+/* eslint-disable @neetohq/neeto/file-name-and-export-name-standards */
 import React from "react";
 
 import classnames from "classnames";

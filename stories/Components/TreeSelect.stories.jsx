@@ -255,7 +255,7 @@ WithCustomSuffixAndSwitcherIcon.args = {
   switcherIcon: DownArrow,
 };
 
-const FormikTreeSelectStory = _ => (
+const FormikTreeSelectStory = () => (
   <Form
     className="space-y-2"
     formikProps={{

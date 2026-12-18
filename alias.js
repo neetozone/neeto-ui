@@ -9,5 +9,6 @@ module.exports = {
     layouts: path.resolve(__dirname, "./src/layouts"),
     neetoicons: "@neetohq/neeto-icons",
     neetocist: "@neetohq/neeto-cist",
+    neetohotkeys: "@neetohq/neeto-hotkeys",
   },
 };

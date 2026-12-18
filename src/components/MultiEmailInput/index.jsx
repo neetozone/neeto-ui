@@ -42,6 +42,8 @@ const MultiEmailInput = forwardRef(
       visibleEmailsCount = 3,
       isCreateable = true,
       isAlwaysExpanded = false,
+      suffix,
+      prefix,
       ...otherProps
     },
     ref
@@ -202,7 +204,9 @@ const MultiEmailInput = forwardRef(
             isFocused,
             onChange,
             placeholder,
+            prefix,
             ref,
+            suffix,
             value,
             visibleEmailsCount,
             ...(!isOptionsPresent && { menuIsOpen: false }),

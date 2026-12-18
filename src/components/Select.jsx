@@ -238,6 +238,17 @@ const Select = ({
   onKeyDown,
   styles = {},
   dataTestid = "nui",
+  placeholder,
+  isDisabled,
+  isClearable,
+  isSearchable,
+  name,
+  options,
+  fetchMore,
+  totalOptionsCount,
+  isAsyncLoadOptionEnabled,
+  addButtonLabel,
+  portalProps: portalPropsOverride,
   ...otherProps
 }) => {
   const inputId = useId(id);
@@ -273,7 +284,7 @@ const Select = ({
     menuPosition: "fixed",
   };
 
-  const { options, defaultOptions, getOptionValue } = otherProps;
+  const { defaultOptions, getOptionValue } = otherProps;
 
   const getRealOptionValue = option => {
     if (typeof getOptionValue !== "function") {
@@ -284,7 +295,7 @@ const Select = ({
   };
 
   const findInOptions = value => {
-    const { fetchMore, isMulti } = otherProps;
+    const { isMulti } = otherProps;
     if (!value || isMulti || isPresent(fetchMore)) {
       return value;
     }
@@ -372,8 +383,20 @@ const Select = ({
           styles,
           ...portalProps,
           ...otherProps,
+          addButtonLabel,
+          fetchMore,
           hyphenatedDataTestIdLabel,
+          isAsyncLoadOptionEnabled,
+          isClearable,
+          isDisabled,
+          isSearchable,
+          name,
+          options,
+          placeholder,
+
+          totalOptionsCount,
         }}
+        portalProps={portalPropsOverride}
       />
       {!!error && (
         <p

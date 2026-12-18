@@ -1,5 +1,5 @@
 // It's safe to disable this ESlint rule since the neeto-commons-frontend initializers are not set for the storybook.
-/* eslint-disable @bigbinary/neeto/use-show-thumbs-up-toastr */
+/* eslint-disable @neetohq/neeto/use-show-thumbs-up-toastr */
 import React, { useCallback } from "react";
 
 import { ToastContainer } from "react-toastify";

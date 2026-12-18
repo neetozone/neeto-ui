@@ -9,7 +9,11 @@ const ControlledRadio = () => {
   const [value, setValue] = useState("");
 
   return (
-    <Radio label="Radio" value={value} onChange={e => setValue(e.target.value)}>
+    <Radio
+      {...{ value }}
+      label="Radio"
+      onChange={e => setValue(e.target.value)}
+    >
       <Radio.Item label="option1" name="options" value="option1" />
       <Radio.Item label="option2" name="options" value="option2" />
     </Radio>
@@ -32,7 +36,7 @@ describe("Radio", () => {
     });
 
     const { getByText } = render(
-      <Radio label="Radio" onChange={onChange}>
+      <Radio {...{ onChange }} label="Radio">
         <Radio.Item label="option1" name="options" value="option1" />
       </Radio>
     );

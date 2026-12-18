@@ -1,4 +1,4 @@
-/* eslint-disable @bigbinary/neeto/use-common-routes */
+/* eslint-disable @neetohq/neeto/use-common-routes */
 import React, { useMemo } from "react";
 
 import { render, screen, waitFor } from "@testing-library/react";

@@ -80,7 +80,7 @@ const FormikStory = args => (
           </div>
         }
       />
-      {/* eslint-disable-next-line @bigbinary/neeto/use-common-routes */}
+      {/* eslint-disable-next-line @neetohq/neeto/use-common-routes */}
       <Route element={<div>Test</div>} path="/test" />
     </Routes>
   </HistoryRouter>

@@ -2,7 +2,7 @@ const MonacoWebpackPlugin = require("monaco-editor-webpack-plugin");
 import path from "path";
 import { mergeDeepLeft } from "ramda";
 
-import commonResolve from "@bigbinary/neeto-commons-frontend/configs/nanos/webpack/resolve.js";
+import commonResolve from "@neetohq/neeto-commons-frontend/configs/nanos/webpack/resolve.js";
 import projectResolve from "../alias.js";
 
 const rootResolve = mergeDeepLeft(projectResolve, commonResolve);

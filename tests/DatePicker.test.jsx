@@ -142,7 +142,7 @@ describe("DatePicker", () => {
     await waitFor(() => {
       expect(onDateChange).toHaveBeenCalledWith(
         expect.anything(),
-        // eslint-disable-next-line @bigbinary/neeto/use-standard-date-time-formats
+        // eslint-disable-next-line @neetohq/neeto/use-standard-date-time-formats
         dayjs().format("DD/MM/YYYY")
       );
     });
@@ -167,7 +167,7 @@ describe("DatePicker", () => {
     await waitFor(() => {
       expect(onChangeMock).toHaveBeenCalledWith(
         expect.anything(),
-        // eslint-disable-next-line @bigbinary/neeto/use-standard-date-time-formats
+        // eslint-disable-next-line @neetohq/neeto/use-standard-date-time-formats
         minDate.format("DD/MM/YYYY")
       );
     });
@@ -192,7 +192,7 @@ describe("DatePicker", () => {
     await waitFor(() => {
       expect(onChangeMock).toHaveBeenCalledWith(
         expect.anything(),
-        // eslint-disable-next-line @bigbinary/neeto/use-standard-date-time-formats
+        // eslint-disable-next-line @neetohq/neeto/use-standard-date-time-formats
         maxDate.format("DD/MM/YYYY")
       );
     });

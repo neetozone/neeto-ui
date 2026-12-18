@@ -75,7 +75,7 @@ describe("Accordion", () => {
     const onClick = jest.fn();
     const { getByText } = render(
       <Accordion>
-        <Accordion.Item title="Item 1" onClick={onClick}>
+        <Accordion.Item {...{ onClick }} title="Item 1">
           <p>Content 1</p>
         </Accordion.Item>
       </Accordion>

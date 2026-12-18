@@ -228,7 +228,7 @@ const Table = ({
       }
     : false;
 
-  // eslint-disable-next-line @bigbinary/neeto/no-excess-function-arguments
+  // eslint-disable-next-line @neetohq/neeto/no-excess-function-arguments
   const handleTableChange = (pagination, filters, sorter, extras) => {
     setSortedInfo(sorter);
     isDefaultPageChangeHandler && handleTableSortChange(pagination, sorter);

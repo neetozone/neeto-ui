@@ -1,6 +1,6 @@
 import { useRef, useEffect, useCallback, useSyncExternalStore } from "react";
 
-import useHotKeys from "@neetohq/neeto-hotkeys";
+import useHotKeys from "neetohotkeys";
 
 import { manager } from "managers";
 import {
