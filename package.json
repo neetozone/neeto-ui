@@ -209,7 +209,7 @@
     "@neetohq/babel-preset-neeto/@neetohq/neeto-cist": "10.0.0"
   },
   "peerDependencies": {
-    "@babel/runtime": "7.19.0",
+    "@babel/runtime": "^7.19.0 || ^8.0.0",
     "@neetohq/neeto-cist": "*",
     "@neetohq/neeto-commons-frontend": "^10.0.0",
     "@neetohq/neeto-datepicker": "*",

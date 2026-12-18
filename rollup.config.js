@@ -70,6 +70,14 @@ const config = args => {
       exports: "auto",
       interop: "auto",
       assetFileNames: "[name][extname]",
+      // Bundled third-party code imports @babel/runtime/helpers/esm/*, which
+      // @babel/runtime 8 removed. The plain paths resolve to ESM via the
+      // package's export conditions on runtime 7.13+ and on 8.
+      paths: id =>
+        id.replace(
+          /^@babel\/runtime\/helpers\/esm\//,
+          "@babel/runtime/helpers/"
+        ),
     })),
     plugins,
   };
