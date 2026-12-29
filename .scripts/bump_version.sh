@@ -9,6 +9,14 @@ install_gh() {
   sudo apt install gh -y
 }
 
+# NeetoCI's own token pushes the branch, so this one only reads the repo and opens the PR.
+mint_token() {
+  : "${GH_REPO_FULL_NAME:?is not set, so the token cannot be limited to this repo}"
+  GITHUB_APP_TOKEN_REPOSITORIES="${GH_REPO_FULL_NAME#*/}" \
+    GITHUB_APP_TOKEN_PERMISSIONS="contents:read,pull_requests:write" \
+    bash .scripts/mint_github_app_token.sh --print
+}
+
 handle_error() {
   if [ $? -ne 0 ]; then
     echo "Error: $1 failed. Please check the logs and resolve the issue before retrying."
@@ -29,18 +37,23 @@ bump_package() {
 }
 
 raise_pr() {
-  git config user.name "Joseph Mathew"
-  git config user.email "joseph.mathew@bigbinary.com"
+  git config user.name "neeto-automation-bot[bot]"
+  git config user.email "329654883+neeto-automation-bot[bot]@users.noreply.github.com"
   git config core.hooksPath /dev/null
   git push origin --delete bump-version
   git checkout -b bump-version
   git add -A
   git commit -m "Bump version"
   git push --set-upstream origin bump-version
-  gh pr create -B main -H bump-version -t "Bump version" -b "This is an automated PR." -l instant-mergepr -a @me
+  gh pr create -B main -H bump-version -t "Bump version" -b "This is an automated PR." -l instant-mergepr
 }
 
 install_gh
+# Requested once, before anything is published. It lasts an hour, as long as NeetoCI lets this job run.
+GH_TOKEN="$(mint_token)" || exit 1
+export GH_TOKEN
+# Dependency and build code runs after this and must not inherit the App's signing key.
+unset GITHUB_BOT_PRIVATE_KEY
 
 LATEST_COMMIT_SHA=$(git log -1 --pretty=format:"%H")
 echo "Latest commit SHA: $LATEST_COMMIT_SHA"
