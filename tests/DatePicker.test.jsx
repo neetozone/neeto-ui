@@ -148,6 +148,32 @@ describe("DatePicker", () => {
     });
   });
 
+  it("should trigger onChange when a typed date is within minDate and maxDate", async () => {
+    const value = dayjs("2024-03-15");
+    const minDate = dayjs("2024-03-10");
+    const maxDate = dayjs("2024-03-20");
+    const onChangeMock = jest.fn();
+    render(
+      <DatePicker
+        {...{ maxDate, minDate, value }}
+        placeholder="Select date"
+        onChange={onChangeMock}
+      />
+    );
+
+    const input = screen.getByPlaceholderText("Select date");
+    fireEvent.change(input, { target: { value: "12/03/2024" } });
+    fireEvent.blur(input);
+
+    await waitFor(() => {
+      expect(onChangeMock).toHaveBeenCalledWith(
+        expect.anything(),
+        // eslint-disable-next-line @neetohq/neeto/use-standard-date-time-formats
+        dayjs("2024-03-12").format("DD/MM/YYYY")
+      );
+    });
+  });
+
   it("should keep the current value when the typed date is before minDate", async () => {
     const value = dayjs("2024-03-15");
     const minDate = dayjs("2024-03-14");
