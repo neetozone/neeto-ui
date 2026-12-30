@@ -3,10 +3,15 @@ import { TextDecoder, TextEncoder } from "util";
 
 import "@testing-library/jest-dom";
 import failOnConsole from "jest-fail-on-console";
+import { MotionGlobalConfig } from "framer-motion";
 
 import { initializeI18n } from "components/TranslationProvider/i18n";
 
 import { failOnConsoleOptions } from "./jest-config/config";
+
+// framer-motion 12 never finishes exit animations in jsdom, so AnimatePresence
+// keeps closed elements mounted. Skip animations in tests.
+MotionGlobalConfig.skipAnimations = true;
 
 // React Router 7 uses these when it loads, and jsdom doesn't provide them.
 Object.assign(global, { TextDecoder, TextEncoder });

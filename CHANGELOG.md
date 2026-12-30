@@ -23,6 +23,19 @@ Each change is prefixed with one of these keywords::
 - *Fixed*: Denotes bug fixes.
 - *Security*: Pertains to actions taken in response to vulnerabilities.
 
+## 10.1.1 - 2026-12-30
+
+- Changed: the third-party peer dependencies now match the versions products
+  use: `antd` 5.22.1, `classnames` 2.5.1, `dayjs` 1.11.13, `formik` 2.4.6,
+  `framer-motion` 12.43.0, `i18next` 26.7.2, `react-i18next` 17.1.13,
+  `react-resizable` 4.0.2, `react-toastify` 8.0.2 and `zustand` 5.1.0.
+  `react-toastify` moves down from 9.0.1, and `framer-motion`,
+  `react-i18next`, `react-resizable` and `zustand` move up a major version.
+  Products that already use these versions get no Yarn peer warnings from
+  neetoUI.
+- Changed: *DatePicker* no longer clamps a typed date outside `minDate` and
+  `maxDate`. antd 5.22 rejects it and keeps the current value.
+
 ## 9.2.3 - 2026-12-11
 
 - **BREAKING** Changed: the components that use routing now import from

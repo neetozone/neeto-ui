@@ -1,6 +1,6 @@
 import React from "react";
 
-import { render, waitForElementToBeRemoved } from "@testing-library/react";
+import { render, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 
 import { Accordion } from "components";
@@ -50,10 +50,12 @@ describe("Accordion", () => {
     );
     await userEvent.click(getByText("Item 1"));
     expect(getByText("Content 1")).toBeInTheDocument();
-    await userEvent.type(getByText("Item 1"), "{space}");
-    await waitForElementToBeRemoved(() => queryByText("Content 1"));
+    await userEvent.type(getByText("Item 1"), "[Space]", { skipClick: true });
+    await waitFor(() =>
+      expect(queryByText("Content 1")).not.toBeInTheDocument()
+    );
     expect(queryByText("Content 1")).not.toBeInTheDocument();
-    await userEvent.type(getByText("Item 1"), "{enter}");
+    await userEvent.type(getByText("Item 1"), "{Enter}", { skipClick: true });
     expect(getByText("Content 1")).toBeInTheDocument();
   });
 
@@ -67,7 +69,7 @@ describe("Accordion", () => {
     );
     await userEvent.click(getByText("Item 1"));
     expect(getByText("Content 1")).toBeInTheDocument();
-    await userEvent.type(getByText("Item 1"), "a");
+    await userEvent.type(getByText("Item 1"), "a", { skipClick: true });
     expect(getByText("Content 1")).toBeInTheDocument();
   });
 
@@ -98,7 +100,9 @@ describe("Accordion", () => {
     await userEvent.click(getByText("Item 1"));
     expect(getByText("Content 1")).toBeInTheDocument();
     await userEvent.click(getByText("Item 2"));
-    await waitForElementToBeRemoved(() => queryByText("Content 1"));
+    await waitFor(() =>
+      expect(queryByText("Content 1")).not.toBeInTheDocument()
+    );
     expect(queryByText("Content 1")).not.toBeInTheDocument();
     expect(getByText("Content 2")).toBeInTheDocument();
   });
