@@ -148,7 +148,7 @@ describe("DatePicker", () => {
     });
   });
 
-  it("if selected date is before minDate then it should round to minDate", async () => {
+  it("should keep the current value when the typed date is before minDate", async () => {
     const value = dayjs("2024-03-15");
     const minDate = dayjs("2024-03-14");
     const onChangeMock = jest.fn();
@@ -164,16 +164,15 @@ describe("DatePicker", () => {
     fireEvent.change(input, { target: { value: "10/10/2000" } });
     fireEvent.blur(input);
 
+    // antd rejects a typed date outside minDate and maxDate and restores the
+    // current value, so onChange is not called.
     await waitFor(() => {
-      expect(onChangeMock).toHaveBeenCalledWith(
-        expect.anything(),
-        // eslint-disable-next-line @neetohq/neeto/use-standard-date-time-formats
-        minDate.format("DD/MM/YYYY")
-      );
+      expect(input).toHaveValue(value.format("DD/MM/YYYY"));
     });
+    expect(onChangeMock).not.toHaveBeenCalled();
   });
 
-  it("if selected date is after maxDate then it should round to maxDate", async () => {
+  it("should keep the current value when the typed date is after maxDate", async () => {
     const value = dayjs("2024-03-11");
     const maxDate = dayjs("2024-03-14");
     const onChangeMock = jest.fn();
@@ -189,13 +188,12 @@ describe("DatePicker", () => {
     fireEvent.change(input, { target: { value: "10/10/2025" } });
     fireEvent.blur(input);
 
+    // antd rejects a typed date outside minDate and maxDate and restores the
+    // current value, so onChange is not called.
     await waitFor(() => {
-      expect(onChangeMock).toHaveBeenCalledWith(
-        expect.anything(),
-        // eslint-disable-next-line @neetohq/neeto/use-standard-date-time-formats
-        maxDate.format("DD/MM/YYYY")
-      );
+      expect(input).toHaveValue(value.format("DD/MM/YYYY"));
     });
+    expect(onChangeMock).not.toHaveBeenCalled();
   });
 
   it("it should render the saved value though it's outside the allowed ranges", () => {
