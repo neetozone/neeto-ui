@@ -23,6 +23,10 @@ Each change is prefixed with one of these keywords::
 - *Fixed*: Denotes bug fixes.
 - *Security*: Pertains to actions taken in response to vulnerabilities.
 
+## 10.1.2 - 2026-12-31
+
+- Changed: the `qs` peer dependency is now 6.16.2, the version products use.
+
 ## 10.1.1 - 2026-12-30
 
 - Changed: the third-party peer dependencies now match the versions products
