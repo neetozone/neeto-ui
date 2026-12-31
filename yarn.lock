@@ -3847,7 +3847,7 @@ __metadata:
     prettier: "npm:2.6.2"
     prettier-plugin-tailwindcss: "npm:0.1.10"
     prop-types: "npm:15.8.1"
-    qs: "npm:6.16.2"
+    qs: "npm:6.16.3"
     ramda: "npm:^0.29.0"
     raw-loader: "npm:4.0.2"
     react: "npm:19.3.1"
@@ -3896,7 +3896,7 @@ __metadata:
     i18next: 26.7.2
     linkify-react: 4.3.2
     linkifyjs: 4.3.2
-    qs: 6.16.2
+    qs: 6.16.3
     ramda: ^0.29.0
     react: 19.3.1
     react-colorful: ^5.6.1
@@ -11534,29 +11534,18 @@ __metadata:
   linkType: hard
 
 "js-yaml@npm:^3.13.1":
-  version: 3.15.2
-  resolution: "js-yaml@npm:3.15.2"
+  version: 3.15.3
+  resolution: "js-yaml@npm:3.15.3"
   dependencies:
     argparse: "npm:^1.0.7"
     esprima: "npm:^4.0.0"
   bin:
     js-yaml: bin/js-yaml.js
-  checksum: 10c0/e341df211dece9d4b784849647ad7568b5b6a58a9ee58ead750482316d83276387343649fe4b71522705dc6c76acf97718588f23dc19443833ef3e75033af967
+  checksum: 10c0/c630eb835c99a5c3ebca37f7a8b45202eff09b41152e767dcb42999ff1f237762a582239e5a60ca5544b1e83561eab0ea9d072caad73107be6c61c6936b62a00
   languageName: node
   linkType: hard
 
-"js-yaml@npm:^4.1.0":
-  version: 4.1.0
-  resolution: "js-yaml@npm:4.1.0"
-  dependencies:
-    argparse: "npm:^2.0.1"
-  bin:
-    js-yaml: bin/js-yaml.js
-  checksum: 10c0/184a24b4eaacfce40ad9074c64fd42ac83cf74d8c8cd137718d456ced75051229e5061b8633c3366b8aada17945a7a356b337828c19da92b51ae62126575018f
-  languageName: node
-  linkType: hard
-
-"js-yaml@npm:^4.3.2":
+"js-yaml@npm:^4.1.0, js-yaml@npm:^4.3.2":
   version: 4.3.3
   resolution: "js-yaml@npm:4.3.3"
   dependencies:
@@ -14554,13 +14543,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"qs@npm:6.16.2":
-  version: 6.16.2
-  resolution: "qs@npm:6.16.2"
+"qs@npm:6.16.3":
+  version: 6.16.3
+  resolution: "qs@npm:6.16.3"
   dependencies:
     es-define-property: "npm:^1.0.1"
     side-channel: "npm:^1.1.1"
-  checksum: 10c0/945e933f943e419bcd0ca54eeacff7d7bb5a098de886249425cbba3b5ed1be10e177b84b97d7d2c4099e90afa09bb3489112672b89dfa56edc0b5bcb829c456b
+  checksum: 10c0/05d3ff1087eb5af0e07be63599b6ac3c629b323c3c807c6fa6c01f731f8bab694e194c3e59d151dbc9447f199d2239c3d53243f436ac16f0081ec2d54a6e813a
   languageName: node
   linkType: hard
 
@@ -18134,8 +18123,8 @@ __metadata:
   linkType: hard
 
 "ws@npm:^8.18.0":
-  version: 8.21.1
-  resolution: "ws@npm:8.21.1"
+  version: 8.23.4
+  resolution: "ws@npm:8.23.4"
   peerDependencies:
     bufferutil: ^4.0.1
     utf-8-validate: ">=5.0.2"
@@ -18144,7 +18133,7 @@ __metadata:
       optional: true
     utf-8-validate:
       optional: true
-  checksum: 10c0/c4c6f1d95f6d465262de2037c57c715725d67e078dd49420ede4e19115668aba159cb64d85c5e89c06eb2826be599e62e5095860ad6cc54ff42e8bd7684e1db8
+  checksum: 10c0/81233c045521475503b5d7a36d60103bdafbdbb9640ef2c6413e1f11002cc0c88271ddfe0a0df1370e4d8d2021cffeaf25bab16c01eb4b7946f1b1ab0f31b836
   languageName: node
   linkType: hard
 
