@@ -3847,7 +3847,7 @@ __metadata:
     prettier: "npm:2.6.2"
     prettier-plugin-tailwindcss: "npm:0.1.10"
     prop-types: "npm:15.8.1"
-    qs: "npm:^6.17.2"
+    qs: "npm:6.16.2"
     ramda: "npm:^0.29.0"
     raw-loader: "npm:4.0.2"
     react: "npm:19.3.1"
@@ -3896,7 +3896,7 @@ __metadata:
     i18next: 26.7.2
     linkify-react: 4.3.2
     linkifyjs: 4.3.2
-    qs: ^6.17.2
+    qs: 6.16.2
     ramda: ^0.29.0
     react: 19.3.1
     react-colorful: ^5.6.1
@@ -14554,13 +14554,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"qs@npm:^6.17.2":
-  version: 6.17.2
-  resolution: "qs@npm:6.17.2"
+"qs@npm:6.16.2":
+  version: 6.16.2
+  resolution: "qs@npm:6.16.2"
   dependencies:
     es-define-property: "npm:^1.0.1"
     side-channel: "npm:^1.1.1"
-  checksum: 10c0/37133d66ea408180b7405cb6d58c9670f1711a83c26f695ef0b1fe516ff970ca4580c6cbdaf8f137f2e81353334b51763cb85f0823ff62efbcceb834fa4329be
+  checksum: 10c0/945e933f943e419bcd0ca54eeacff7d7bb5a098de886249425cbba3b5ed1be10e177b84b97d7d2c4099e90afa09bb3489112672b89dfa56edc0b5bcb829c456b
   languageName: node
   linkType: hard
 
